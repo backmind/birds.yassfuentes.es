@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Sat, 28 Nov 2026 10:34:32 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 10:35:03 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Esmerejón (Falco columbarius)</title>
+      <link>https://birds.yassfuentes.es/birds/merlin.html</link>
+      <guid isPermaLink="false">bird-of-the-day-merlin-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 10:35:03 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/324285453/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Kathlin Simpkins / iNaturalist (CC0)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/324285453/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 233 · 2026 · 11 · 29</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/merlin.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/324285453/large.jpg" alt="Esmerejón" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Kathlin Simpkins / iNaturalist (CC0)</em></small></p>
+<h2>Esmerejón — <em>Falco columbarius</em></h2>
+<p><small><em>Falconidae</em> · <em>Falconiformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22696453">LC</a> · Preocupación Menor</small></p>
+<p>El esmerejón (<em>Falco columbarius</em>) es un pequeño pero formidable cazador alado, dotado de un porte compacto y una audacia que desafía su modesto tamaño. Aunque apenas supera en longitud al <a href="https://ebird.org/species/amekes?siteLanguage=es" target="_blank" rel="noopener">cernícalo americano</a> (<em>Falco sparverius</em>), su complexión es sensiblemente más robusta y pesada, otorgándole en vuelo la apariencia de un ave de mayor envergadura. Esta rapaz habita los extensos paisajes de la taiga, marismas abiertas y praderas boreales de Eurasia y Norteamérica, desplazándose en los meses más fríos hacia el sur del continente europeo y el norte de África. Su método de caza es un alarde de precisión y velocidad: persigue pequeñas aves mediante vuelos cortantes, rápidos y rasantes, confiando en su aceleración sostenida para agotar a sus presas en persecuciones implacables a campo abierto.</p>
+<p>Antaño denominado «halcón palomero» porque su aleteo vigoroso y su silueta pueden confundirse a la distancia con los de una paloma —origen de su apelativo científico columbarius—, este halcón no construye sus propios nidos. En su lugar, suele reutilizar plataformas abandonadas por córvidos o rapaces mayores para sacar adelante a su única nidada anual. Tras el drástico declive que sufrieron sus poblaciones rurales durante la era de pesticidas como el DDT, el esmerejón protagonizó una notable recuperación a partir de la década de 1960. Parte de este éxito radica en su flexibilidad ecológica, pues aprendió a colonizar centros urbanos, aprovechando la abundancia de arbolado y presas en las ciudades para prosperar y afianzar su rol como uno de los reguladores más dinámicos de las comunidades aviares del hemisferio norte.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Silueta robusta y compacta en vuelo, con alas relativamente puntiagudas de base ancha que le otorgan un aspecto similar al de una paloma.</li><li>Marcado dimorfismo sexual en el plumaje adulto: machos con el dorso gris azulado y hembras más corpulentas con tonos pardo oscuros.</li><li>Pecho y vientre densamente estriados con manchas longitudinales de tonos castaños o anteados.</li><li>Vuelo de caza directo, batido y constante a baja altura, sin la tendencia a cernirse en un punto fijo característica de otros pequeños halcones.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/9813242"><img src="https://birds.yassfuentes.es/maps/merlin.png" alt="Distribución mundial de Falco columbarius según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/merlin?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Falco_columbarius">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/merlin/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=merlin&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Arao común (Uria aalge)</title>
       <link>https://birds.yassfuentes.es/birds/commur.html</link>
@@ -616,27 +637,6 @@
 <ul><li>Pico robusto y fuerte adaptado para la captura de presas en inmersión.</li><li>Plumaje nupcial distintivo con cuello rojizo y vocalizaciones estridentes en las áreas de cría.</li><li>Comportamiento agresivo y territorial que incluye embestidas y ataques desde debajo del agua.</li><li>Tamaño corporal sensiblemente mayor en las poblaciones norteamericanas y de Asia oriental respecto a las eurasiáticas occidentales.</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2482051"><img src="https://birds.yassfuentes.es/maps/rengre.png" alt="Distribución mundial de Podiceps grisegena según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/rengre?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Podiceps_grisegena">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/rengre/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=rengre&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Cisne Negro (Cygnus atratus)</title>
-      <link>https://birds.yassfuentes.es/birds/blkswa.html</link>
-      <guid isPermaLink="false">bird-of-the-day-blkswa-2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 08:44:20 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/large.jpg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">Kevin Yonando / iNaturalist (CC BY-NC)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/large.jpg" />
-      <content:encoded><![CDATA[<p><small>№ 203 · 2026 · 10 · 30</small></p>
-<p><a href="https://birds.yassfuentes.es/birds/blkswa.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/large.jpg" alt="Cisne Negro" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© Kevin Yonando / iNaturalist (CC BY-NC)</em></small></p>
-<h2>Cisne Negro — <em>Cygnus atratus</em></h2>
-<p><small><em>Anatidae</em> · <em>Anseriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22679843">LC</a> · Preocupación Menor</small></p>
-<p>El <a href="https://birds.yassfuentes.es/birds/blkswa.html">Cisne Negro</a> (<em>Cygnus atratus</em>) es una majestuosa ave acuática endémica de Australia, donde frecuenta una amplia variedad de humedales, lagunas someras y estuarios protegidos. A diferencia de sus congéneres del hemisferio norte, presenta un plumaje casi íntegramente oscuro, de tonalidades que van del gris pizarra al negro tizón, que contrasta de forma deslumbrante con unas plumas de vuelo de un blanco inmaculado que solo se revelan plenamente cuando alza el vuelo. En el agua se desplaza con una elegancia pausada, empleando su cuello extraordinariamente largo y flexible para alcanzar la vegetación sumergida y las algas de las que se sustenta, manteniendo limpios y oxigenados los canales fluviales.</p>
-<p>Durante siglos, en el pensamiento occidental prevaleció la convicción absoluta de que todos los cisnes eran exclusivamente blancos, hasta el punto de que la noción de un ejemplar oscuro se utilizaba como metáfora filosófica para describir lo imposible. Este paradigma se transformó por completo en 1697, cuando la expedición del navegante neerlandés Willem de Vlamingh descubrió ejemplares vivos en el occidente australiano, desatando una profunda controversia entre los naturalistas de la época. Cautivados por su singularidad, los seres humanos llevaron al <a href="https://birds.yassfuentes.es/birds/blkswa.html">Cisne Negro</a> a estanques ornamentales de Europa, India y posteriormente América, donde ha sido admirado durante generaciones sin llegar a consolidar poblaciones asilvestradas en dichos continentes.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Plumaje casi por completo negro carbón o gris hollín, con plumas remeras blancas visibles al desplegar las alas.</li><li>Pico de un llamativo color rojo carmín, cruzado cerca de la punta por una franja estrecha de color blanco.</li><li>Cuello sumamente largo y esbelto, que suele mantener erguido o en una grácil curvatura en forma de &#x27;S&#x27;.</li><li>Patas palmeadas de color gris oscuro o negruzco, adaptadas a la natación en aguas tranquilas.</li></ul>
-<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2498344"><img src="https://birds.yassfuentes.es/maps/blkswa.png" alt="Distribución mundial de Cygnus atratus según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
-<p><small><a href="https://ebird.org/species/blkswa?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Cygnus_atratus">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/blkswa/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=blkswa&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

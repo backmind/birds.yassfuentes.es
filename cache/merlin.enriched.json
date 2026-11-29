@@ -1,0 +1,11 @@
+{
+  "prose": "El esmerejón (Falco columbarius) es un pequeño pero formidable cazador alado, dotado de un porte compacto y una audacia que desafía su modesto tamaño. Aunque apenas supera en longitud al cernícalo americano (Falco sparverius), su complexión es sensiblemente más robusta y pesada, otorgándole en vuelo la apariencia de un ave de mayor envergadura. Esta rapaz habita los extensos paisajes de la taiga, marismas abiertas y praderas boreales de Eurasia y Norteamérica, desplazándose en los meses más fríos hacia el sur del continente europeo y el norte de África. Su método de caza es un alarde de precisión y velocidad: persigue pequeñas aves mediante vuelos cortantes, rápidos y rasantes, confiando en su aceleración sostenida para agotar a sus presas en persecuciones implacables a campo abierto.\n\nAntaño denominado «halcón palomero» porque su aleteo vigoroso y su silueta pueden confundirse a la distancia con los de una paloma —origen de su apelativo científico columbarius—, este halcón no construye sus propios nidos. En su lugar, suele reutilizar plataformas abandonadas por córvidos o rapaces mayores para sacar adelante a su única nidada anual. Tras el drástico declive que sufrieron sus poblaciones rurales durante la era de pesticidas como el DDT, el esmerejón protagonizó una notable recuperación a partir de la década de 1960. Parte de este éxito radica en su flexibilidad ecológica, pues aprendió a colonizar centros urbanos, aprovechando la abundancia de arbolado y presas en las ciudades para prosperar y afianzar su rol como uno de los reguladores más dinámicos de las comunidades aviares del hemisferio norte.",
+  "identification": [
+    "Silueta robusta y compacta en vuelo, con alas relativamente puntiagudas de base ancha que le otorgan un aspecto similar al de una paloma.",
+    "Marcado dimorfismo sexual en el plumaje adulto: machos con el dorso gris azulado y hembras más corpulentas con tonos pardo oscuros.",
+    "Pecho y vientre densamente estriados con manchas longitudinales de tonos castaños o anteados.",
+    "Vuelo de caza directo, batido y constante a baja altura, sin la tendencia a cernirse en un punto fijo característica de otros pequeños halcones."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-11-29T10:37:53Z"
+}

@@ -2535,6 +2535,17 @@
       "imageHeight": 803,
       "photographer": "Анна Голубева",
       "attribution": "Анна Голубева / iNaturalist (CC BY-NC-ND)"
+    },
+    {
+      "speciesCode": "merlin",
+      "comName": "Esmerejón",
+      "sciName": "Falco columbarius",
+      "date": "2026-11-29",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/324285453/large.jpg",
+      "imageWidth": 2008,
+      "imageHeight": 1506,
+      "photographer": "Kathlin Simpkins",
+      "attribution": "Kathlin Simpkins / iNaturalist (CC0)"
     }
   ]
 }
