@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Sun, 29 Nov 2026 10:35:03 +0000</pubDate>
+    <pubDate>Mon, 30 Nov 2026 11:47:09 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Codorniz común (Coturnix coturnix)</title>
+      <link>https://birds.yassfuentes.es/birds/comqua1.html</link>
+      <guid isPermaLink="false">bird-of-the-day-comqua1-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 11:47:09 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/5788480/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Ján Svetlík / iNaturalist (CC BY-NC-ND)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/5788480/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 234 · 2026 · 11 · 30 · <a href="https://birds.yassfuentes.es/birds/comqua1.html">Ya publicada: 2026 · 07 · 19</a></small></p>
+<p><a href="https://birds.yassfuentes.es/birds/comqua1.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/5788480/large.jpg" alt="Codorniz común" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Ján Svetlík / iNaturalist (CC BY-NC-ND)</em></small></p>
+<h2>Codorniz común — <em>Coturnix coturnix</em></h2>
+<p><small><em>Phasianidae</em> · <em>Galliformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22678944">LC</a> · Preocupación Menor</small></p>
+<p>La <a href="https://birds.yassfuentes.es/birds/comqua1.html">Codorniz Común</a> (<em>Coturnix coturnix</em>) es una pequeña y rechoncha ave galliforme que prefiere la discreción de los altos pastizales y los campos de cereal de Eurafrasia. Durante la primavera y el verano, estos campos se convierten en su hogar temporal, donde se desplaza con sigilo entre la vegetación. Su comportamiento es sumamente esquivo; prefiere confiar en su extraordinario plumaje críptico, de tonos terrosos, ocráceos y negros, para pasar completamente desapercibida ante los depredadores en el suelo. Solo cuando se la sobresalta de forma inminente, emprende un vuelo repentino y ruidoso, caracterizado por fuertes batidos de alas seguidos de cortos planeos, para volver a ocultarse rápidamente en la espesura. A pesar de su apariencia terrestre y pesada, realiza asombrosas migraciones estacionales, viajando hacia el sur para invernar en África y, en menor medida, en las regiones más templadas del sur de Europa.</p>
+<p>Lo que realmente delata la presencia de la <a href="https://birds.yassfuentes.es/birds/comqua1.html">codorniz común</a> en la inmensidad de las llanuras agrícolas es la inconfundible voz del macho. Su canto, un enérgico y rítmico trisílabo que resuena como un &#x27;pal-pa-la&#x27; o &#x27;par-pa-lá&#x27;, puede escucharse con insistencia incluso durante las horas nocturnas. Existe un marcado dimorfismo sexual en su garganta: los machos lucen un dibujo oscuro en forma de ancla y un pecho anaranjado, mientras que las hembras presentan un pecho blanquecino moteado de negro y emiten un sutil reclamo bisilábico. En el ecosistema, esta especie cumple un rol fundamental como consumidora de semillas e insectos, conectando la cadena trófica de los medios abiertos. Curiosamente, su observación directa es tan difícil que a menudo es casi imposible distinguirla en el campo de la <a href="https://ebird.org/species/japqua?siteLanguage=es" target="_blank" rel="noopener">codorniz japonesa</a>, una especie criada en cautividad que ocasionalmente se escapa al medio natural.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Plumaje dorsal altamente críptico de tonos marrones, ocráceos y negros, con una ceja pálida bien definida.</li><li>Canto del macho fuerte y rítmico, un trisílabo que suena como &#x27;pal-pa-la&#x27; o &#x27;par-pa-lá&#x27;, emitido frecuentemente también de noche.</li><li>Dimorfismo sexual visible en la garganta: el macho muestra un diseño oscuro en forma de ancla y pecho anaranjado, mientras que la hembra carece de este diseño y tiene el pecho blanquecino moteado.</li><li>Vuelo de escape característico, despegando de forma repentina con batidos de alas enérgicos seguidos de planeos cortos antes de volver a ocultarse.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2474156"><img src="https://birds.yassfuentes.es/maps/comqua1.png" alt="Distribución mundial de Coturnix coturnix según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/comqua1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Coturnix_coturnix">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/comqua1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=comqua1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Esmerejón (Falco columbarius)</title>
       <link>https://birds.yassfuentes.es/birds/merlin.html</link>
@@ -616,27 +637,6 @@
 <ul><li>Plumaje ancestral gris azulado con dos barras negras transversales en las alas y obispillo de tono blanquecino, si bien las formas asilvestradas muestran una gran variación de colores.</li><li>Reflejos iridiscentes verdes y púrpuras muy característicos en los costados y la parte posterior del cuello.</li><li>Ojos con iris de un intenso color anaranjado o rojizo y patas de color carmesí.</li><li>Canto consistente en un arrullo grave, gutural y rítmico emitido comúnmente durante el cortejo.</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2495414"><img src="https://birds.yassfuentes.es/maps/rocpig.png" alt="Distribución mundial de Columba livia según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/rocpig?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Columba_livia">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/rocpig/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=rocpig&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Somormujo Cuellirrojo (Podiceps grisegena)</title>
-      <link>https://birds.yassfuentes.es/birds/rengre.html</link>
-      <guid isPermaLink="false">bird-of-the-day-rengre-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 08:29:30 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/653469754/large.jpg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">Erik Eckstein / iNaturalist (CC BY-NC)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/653469754/large.jpg" />
-      <content:encoded><![CDATA[<p><small>№ 204 · 2026 · 10 · 31</small></p>
-<p><a href="https://birds.yassfuentes.es/birds/rengre.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/653469754/large.jpg" alt="Somormujo Cuellirrojo" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© Erik Eckstein / iNaturalist (CC BY-NC)</em></small></p>
-<h2>Somormujo Cuellirrojo — <em>Podiceps grisegena</em></h2>
-<p><small><em>Podicipedidae</em> · <em>Podicipediformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22696599">LC</a> · Preocupación Menor</small></p>
-<p>En las tranquilas masas de agua somera del norte del continente holártico, entre la vegetación palustre densa, habita el <a href="https://birds.yassfuentes.es/birds/rengre.html">Somormujo Cuellirrojo</a> (<em>Podiceps grisegena</em>). Esta gran ave acuática, de temperamento marcadamente territorial y pugnaz, establece sus dominios estivales en lagos de agua dulce, humedales de las praderas y masas acuáticas forestales hasta el límite de la vegetación de árboles. Con la llegada del invierno, el <a href="https://birds.yassfuentes.es/birds/rengre.html">Somormujo Cuellirrojo</a> emprende viajes migratorios hacia las costas marinas de aguas calmas y grandes lagos continentales. Durante la estación reproductiva, su presencia no pasa desapercibida: su llamativo plumaje se combina con un repertorio de reclamos estridentes que resuenan sobre la superficie de los lagos.</p>
-<p>Dotado de un pico robusto, el <a href="https://birds.yassfuentes.es/birds/rengre.html">Somormujo Cuellirrojo</a> es un ágil depredador que se sumerge para capturar una amplia variedad de presas acuáticas. Su comportamiento defensivo es verdaderamente notable: para mantener a salvo su territorio de cría, no duda en ejecutar inmersiones tácticas y lanzar ataques submarinos sorpresa contra otras aves acuáticas que traspasen sus límites. Como curiosidad biológica, los ejemplares pertenecientes a las poblaciones de Norteamérica y el este de Asia son de mayor tamaño que sus congéneres de Europa y Asia occidental. Fuera de las rutas migratorias, rara vez se le observa volar, prefiriendo pasar la mayor parte de su vida nadando, buceando y manteniendo un perfil discreto durante los meses invernales.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Pico robusto y fuerte adaptado para la captura de presas en inmersión.</li><li>Plumaje nupcial distintivo con cuello rojizo y vocalizaciones estridentes en las áreas de cría.</li><li>Comportamiento agresivo y territorial que incluye embestidas y ataques desde debajo del agua.</li><li>Tamaño corporal sensiblemente mayor en las poblaciones norteamericanas y de Asia oriental respecto a las eurasiáticas occidentales.</li></ul>
-<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2482051"><img src="https://birds.yassfuentes.es/maps/rengre.png" alt="Distribución mundial de Podiceps grisegena según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
-<p><small><a href="https://ebird.org/species/rengre?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Podiceps_grisegena">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/rengre/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=rengre&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
