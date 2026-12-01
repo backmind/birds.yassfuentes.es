@@ -1,0 +1,16 @@
+{
+  "description": "El martinete común, huaco⁸ o guaco es una especie de ave pelecaniforme de la familia Ardeidae, ampliamente distribuida por Eurasia, África y América.",
+  "description_source": "wikipedia",
+  "bow_intro": "La garza nocturna de corona negra ( Nycticorax nycticorax ) es la garza más ampliamente distribuida en el mundo y se reproduce en todos los continentes excepto en la Antártida y Australia, donde el género está representado por la garza nocturna rufo (Nycticorax caledonicus ). Aunque está muy extendida y es común en Norteamérica, su coloración y comportamiento, así como sus hábitos alimentarios nocturnos y crepusculares -especialmente fuera de la temporada reproductiva- la hacen menos llamativa que muchas garzas diurnas. Esta garza es una buscadora oportunista que se alimenta de una gran variedad de organismos terrestres, pero su dieta consiste principalmente en peces y otros organismos marinos y de agua dulce. La dieta de esta garza nocturna ha magnificado su exposición a los contaminantes, especialmente al DDT, un pesticida organoclorado persistente que parece haber causado fallos reproductivos en algunas poblaciones y puede haber contribuido al posterior declive de la población local en la década de 1960. Desde entonces, un amplio muestreo ha demostrado que, aunque algunas poblaciones siguen acumulando contaminantes, éstos parecen haber tenido un efecto mínimo sobre el éxito reproductivo y los niveles de población.",
+  "taxonomy": {},
+  "wikipedia_summary": "El martinete común, huaco⁸ o guaco es una especie de ave pelecaniforme de la familia Ardeidae, ampliamente distribuida por Eurasia, África y América.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Nycticorax_nycticorax",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 2480863,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=2480863&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22697211"
+}

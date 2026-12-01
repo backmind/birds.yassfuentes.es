@@ -2557,6 +2557,17 @@
       "imageHeight": 565,
       "photographer": "Ján Svetlík",
       "attribution": "Ján Svetlík / iNaturalist (CC BY-NC-ND)"
+    },
+    {
+      "speciesCode": "bcnher",
+      "comName": "Martinete común",
+      "sciName": "Nycticorax nycticorax",
+      "date": "2026-12-01",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49357930/large.jpg",
+      "imageWidth": 2048,
+      "imageHeight": 1365,
+      "photographer": "Kyle Nessen",
+      "attribution": "Kyle Nessen / iNaturalist (CC0)"
     }
   ]
 }

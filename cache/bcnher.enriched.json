@@ -1,0 +1,12 @@
+{
+  "prose": "El martinete común (Nycticorax nycticorax) es la garza con mayor distribución del planeta, colonizando estuarios, lagunas y riberas arboladas a lo largo de Eurasia, África y las Américas. A diferencia de las garzas de porte esbelto que patrullan a la luz del sol, esta especie posee una silueta compacta y rechoncha, adaptada a una existencia sigilosa. Durante las horas más luminosas del día, suele permanecer inmóvil y oculta entre el follaje denso que cuelga sobre el agua. Es al caer el crepúsculo y durante la noche cuando despliega su maestría cinegética: apostado con paciencia infinita en orillas o ramas bajas, aguarda en absoluta quietud hasta proyectar con fulminante precisión su fuerte pico sobre peces, crustáceos o pequeños anfibios.\n\nAl cazar en la penumbra, el martinete común ocupa un nicho ecológico complementario al de sus parientes diurnos, actuando como un regulador clave de las poblaciones acuáticas. Al hallarse en una posición elevada de la cadena trófica, sufre de forma acentuada la acumulación de contaminantes; durante la década de 1960, pesticidas organoclorados como el DDT causaron serios problemas reproductivos en diversas colonias, evidenciando el papel de esta ave como bioindicador de la salud ambiental. Aunque muchas poblaciones arrastran trazas de toxinas, la especie ha demostrado una notable capacidad de recuperación. En la oscuridad del vuelo, suele delatar su paso mediante un graznido seco y penetrante, un reclamo que en distintas regiones le ha valido el apelativo popular de «huaco» o «guaco».",
+  "identification": [
+    "Silueta compacta y robusta, con cuello corto, patas amarillas y pico negro, grueso y puntiagudo.",
+    "Adultos con el píleo y la espalda de color negro brillante, alas grises y vientre blanquecino.",
+    "Ojos grandes de color rojo carmesí intenso en los individuos adultos.",
+    "Finas plumas blancas ornamentales que caen desde la nuca durante la temporada reproductiva.",
+    "Vocalización áspera y gutural semejante a un graznido seco («cuoc»), emitida frecuentemente al volar de noche."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-01T19:29:16Z"
+}
