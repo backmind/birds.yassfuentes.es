@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Thu, 03 Dec 2026 00:37:38 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 03:17:30 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Pato criollo (Cairina moschata)</title>
+      <link>https://birds.yassfuentes.es/birds/musduc.html</link>
+      <guid isPermaLink="false">bird-of-the-day-musduc-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 03:17:30 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/54389963/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Bernard DUPONT / iNaturalist (CC BY-SA)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/54389963/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 238 · 2026 · 12 · 04</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/musduc.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/54389963/large.jpg" alt="Pato criollo" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Bernard DUPONT / iNaturalist (CC BY-SA)</em></small></p>
+<h2>Pato criollo — <em>Cairina moschata</em></h2>
+<p><small><em>Anatidae</em> · <em>Anseriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22680061">LC</a> · Preocupación Menor</small></p>
+<p>En las selvas tropicales y humedales que se extienden desde el norte de México hasta el centro de Argentina, habita una de las anátidas más singulares del neotrópico: el <a href="https://birds.yassfuentes.es/birds/musduc.html">pato criollo</a> (<em>Cairina moschata</em>). De complexión robusta y plumaje predominantemente oscuro, este ave destaca por su sorprendente agilidad para desenvolverse tanto en el agua como en las alturas de la vegetación. A diferencia de la mayoría de las anátidas, el <a href="https://birds.yassfuentes.es/birds/musduc.html">pato criollo</a> es parcialmente arborícola; a pesar de su gran tamaño, encuentra refugio entre las ramas de los árboles para descansar y aprovecha las cavidades del dosel para nidificar. En estado silvestre es una especie cautelosa y esquiva, activa principalmente durante las primeras luces del alba y el crepúsculo, momentos en los que se desplaza entre sus zonas de alimentación.</p>
+<p>Observarlo en vuelo revela una silueta maciza de alas y cola anchas, donde destacan las prominentes manchas blancas en las coberteras superiores de los adultos. Su dieta es omnívora y equilibrada, abarcando desde vegetación acuática, granos y frutos hasta pequeños peces, insectos y cangrejos. Aunque existe un marcado dimorfismo en el tamaño —siendo los machos considerablemente más grandes que las hembras—, ambos sexos comparten un plumaje similar. Criado en cautiverio desde la antigüedad, hoy coexisten poblaciones silvestres con ejemplares domésticos asilvestrados que se han establecido con éxito más allá de su área de distribución original.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Plumaje corporal en su mayoría negro u oscuro, con amplias manchas blancas en la parte superior de las alas visibles durante el vuelo.</li><li>Tamaño grande y complexión maciza, con machos significativamente mayores que las hembras.</li><li>Piel desnuda con carúnculas o protuberancias rojas o brozadas alrededor de la base del pico y la cara.</li><li>Hábito característico de posarse y descansar en ramas gruesas de los árboles cercanos al agua.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/9751099"><img src="https://birds.yassfuentes.es/maps/musduc.png" alt="Distribución mundial de Cairina moschata según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/musduc?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Cairina_moschata">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/musduc/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=musduc&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Flamenco común (Phoenicopterus roseus)</title>
       <link>https://birds.yassfuentes.es/birds/grefla3.html</link>
@@ -616,27 +637,6 @@
 <ul><li>Plumaje, pico y patas de un intenso color amarillo anaranjado</li><li>Anillo ocular claro característico alrededor de los ojos</li><li>Canto melodioso compuesto por silbidos y trinos constantes</li><li>Forrajeo activo en parejas o pequeños grupos en el sotobosque y dosel</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2489336"><img src="https://birds.yassfuentes.es/maps/goweye1.png" alt="Distribución mundial de Cleptornis marchei según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/goweye1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Cleptornis_marchei">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/goweye1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=goweye1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Perdiz Roja (Alectoris rufa)</title>
-      <link>https://birds.yassfuentes.es/birds/relpar1.html</link>
-      <guid isPermaLink="false">bird-of-the-day-relpar1-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 09:25:06 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/344898560/large.jpeg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">Olli Pihlajamaa / iNaturalist (CC BY-NC)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/344898560/large.jpeg" />
-      <content:encoded><![CDATA[<p><small>№ 208 · 2026 · 11 · 04</small></p>
-<p><a href="https://birds.yassfuentes.es/birds/relpar1.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/344898560/large.jpeg" alt="Perdiz Roja" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© Olli Pihlajamaa / iNaturalist (CC BY-NC)</em></small></p>
-<h2>Perdiz Roja — <em>Alectoris rufa</em></h2>
-<p><small><em>Phasianidae</em> · <em>Galliformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22678711">NT</a> · Casi Amenazado</small></p>
-<p>En los parajes abiertos y laderas soleadas del suroeste de Europa, la <a href="https://birds.yassfuentes.es/birds/relpar1.html">Perdiz Roja</a> (<em>Alectoris rufa</em>) se mueve con una elegancia serena y sobria. Esta ave galliforme, autóctona de la península ibérica, Francia, el noroeste de Italia y archipiélagos como las Baleares y Córcega, ha hecho del matorral mediterráneo, los campos agrícolas y las zonas pedregosas su hábitat idóneo. De hábitos eminentemente terrestres, confía en la agilidad de sus extremidades antes que emprender el vuelo al detectar algún peligro. Al desplazarse entre la vegetación baja, su plumaje mimetiza a la perfección los tonos castaños de la tierra seca, dejando ver de cerca el sutil diseño de sus costados.</p>
-<p>Su papel en el equilibrio natural es de gran relevancia, al formar parte esencial de la red trófica en los ecosistemas agrícolas y de matorral. Introducida en el sur del Reino Unido como especie cinegética, la <a href="https://birds.yassfuentes.es/birds/relpar1.html">Perdiz Roja</a> coexiste en el extremo norte de su área de distribución con la <a href="https://ebird.org/species/grypar?siteLanguage=es" target="_blank" rel="noopener">perdiz pardilla</a>, mientras que hacia el sudeste de Europa es sustituida por la <a href="https://ebird.org/species/rocpar2?siteLanguage=es" target="_blank" rel="noopener">perdiz griega</a>. Resulta cautivador escuchar su canto al amanecer, una secuencia rítmica y metálica con la que los machos marcan el territorio en la tranquilidad del campo abierto.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Pico, patas y contorno ocular de un intenso color rojo rubí.</li><li>Banda blanca en la garganta enmarcada por un collar negro bien definido que se dispersa en motas hacia el pecho.</li><li>Flancos vistosamente barreados con franjas verticales de tonos blancos, negros, grises y castaños.</li><li>Tendencia a desplazarse a gran velocidad corriendo por el suelo antes de realizar un vuelo corto y ruidoso.</li></ul>
-<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2474051"><img src="https://birds.yassfuentes.es/maps/relpar1.png" alt="Distribución mundial de Alectoris rufa según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
-<p><small><a href="https://ebird.org/species/relpar1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Alectoris_rufa">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/relpar1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=relpar1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,16 @@
+{
+  "description": "El pato criollo, también conocido como bragado, pato negro o pato mudo, es una especie de pato de la familia Anatidae originaria de América tropical y cuya área de distribución actual abarca desde México hasta el centro de Argentina y Uruguay, en zonas de clima tropical y subtropical y entre altitudes que van desde el nivel del mar hasta los 1000 m s. n. m.",
+  "description_source": "wikipedia",
+  "bow_intro": "Muscovy Duck es un pato negro, grande y de complexión robusta, de ríos, estanques y pantanos tropicales. Muscovy Duck comúnmente se mantiene en cautiverio, y en la actualidad existen poblaciones asilvestradas y moscones de tipo doméstico en libertad bastante fuera de su área de distribución original (Donkin 1989), que se extiende desde el extremo sur de Texas y el norte de México hacia el sur hasta el norte de Argentina . El muscovy salvaje también es muy cazado y puede ser muy receloso; cuando se cazan, estos patos se detectan con mayor frecuencia a primera hora de la mañana o a última de la tarde, cuando se les ve volar hacia y desde las zonas de alimentación. En vuelo, Muscovy Duck parece macizo, con alas y cola anchas; las coberteras alares superiores de los adultos son blancas y forman una amplia mancha alar blanca en vuelo. La dieta de Muscovy Duck incluye una variedad de granos, vegetación acuática, frutas, frutos secos, peces pequeños, insectos y cangrejos. Los sexos son similares en plumaje, pero los machos son significativamente más grandes que las hembras. A pesar de su gran tamaño, Muscovy Duck es parcialmente arborícola, descansa en los árboles y anida en cavidades arbóreas y cajas nido.",
+  "taxonomy": {},
+  "wikipedia_summary": "El pato criollo, también conocido como bragado, pato negro o pato mudo, es una especie de pato de la familia Anatidae originaria de América tropical y cuya área de distribución actual abarca desde México hasta el centro de Argentina y Uruguay, en zonas de clima tropical y subtropical y entre altitudes que van desde el nivel del mar hasta los 1000 m s. n. m.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Cairina_moschata",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 9751099,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=9751099&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22680061"
+}
