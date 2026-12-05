@@ -1,0 +1,11 @@
+{
+  "prose": "El negrón especulado (Melanitta fusca) es un pato buceador de complexión robusta, moldeado para desafiar las aguas más frías de Eurasia. Durante la época de cría, busca el refugio de los lagos boreales, los ríos del interior y las lagunas de la tundra, donde nidifica cerca del agua protegido por la densa vegetación ribereña. Al llegar el otoño y helarse las masas de agua dulce del norte, este viajero incansable emprende el vuelo hacia las costas marinas abiertas, como el mar Báltico y el mar del Norte. En estos litorales tempestuosos, el negrón especulado se congrega en grandes bandadas flotantes, soportando el oleaje gracias a un cuerpo denso y una impermeabilidad sobresaliente, impulsándose con sus patas palmeadas hacia profundidades notables en busca de alimento.\n\nEspecializado en la captura de recursos bentónicos, este buceador consume principalmente moluscos bivalvos y crustáceos marinos. Sus poderosas mandíbulas y una molleja especialmente musculosa le permiten engullir las conchas enteras y triturarlas con facilidad, cumpliendo una función ecológica determinante como regulador de las poblaciones de invertebrados del lecho marino. En pleno vuelo sobre el agua salada, la especie desvela el rasgo que le confiere su nombre: un espéculo o parche blanco resplandeciente en las plumas secundarias de las alas, que contrasta vivamente con la oscuridad de su cuerpo y funciona como un destello de cohesión social entre los miembros del grupo mientras navegan a escasa altura sobre las crestas marinas.",
+  "identification": [
+    "Plumaje del macho predominantemente negro con una pequeña y nítida mancha blanca en forma de media luna bajo el ojo.",
+    "Espéculo alar blanco puro en las plumas secundarias, claramente visible tanto en reposo sobre el agua como en vuelo.",
+    "Pico del macho abultado en la base, de color negro con tonos anaranjados y amarillos brillantes hacia el extremo.",
+    "Hembra de plumaje pardo oscuro con dos manchas blanquecinas difusas a los lados del rostro, una entre el pico y el ojo y otra en la zona auricular."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-05T10:52:01Z"
+}

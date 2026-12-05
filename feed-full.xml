@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Fri, 04 Dec 2026 03:17:30 +0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 10:51:26 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed-full.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Negrón especulado (Melanitta fusca)</title>
+      <link>https://birds.yassfuentes.es/birds/whwsco3.html</link>
+      <guid isPermaLink="false">bird-of-the-day-whwsco3-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 10:51:26 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/353787029/large.jpeg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Maksymilian Wojtkiewicz / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/353787029/large.jpeg" />
+      <content:encoded><![CDATA[<p><small>№ 239 · 2026 · 12 · 05</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/whwsco3.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/353787029/large.jpeg" alt="Negrón especulado" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Maksymilian Wojtkiewicz / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Negrón especulado — <em>Melanitta fusca</em></h2>
+<p><small><em>Anatidae</em> · <em>Anseriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22724836">VU</a> · Vulnerable</small></p>
+<p>El <a href="https://birds.yassfuentes.es/birds/whwsco3.html">negrón especulado</a> (<em>Melanitta fusca</em>) es un pato buceador de complexión robusta, moldeado para desafiar las aguas más frías de Eurasia. Durante la época de cría, busca el refugio de los lagos boreales, los ríos del interior y las lagunas de la tundra, donde nidifica cerca del agua protegido por la densa vegetación ribereña. Al llegar el otoño y helarse las masas de agua dulce del norte, este viajero incansable emprende el vuelo hacia las costas marinas abiertas, como el mar Báltico y el mar del Norte. En estos litorales tempestuosos, el <a href="https://birds.yassfuentes.es/birds/whwsco3.html">negrón especulado</a> se congrega en grandes bandadas flotantes, soportando el oleaje gracias a un cuerpo denso y una impermeabilidad sobresaliente, impulsándose con sus patas palmeadas hacia profundidades notables en busca de alimento.</p>
+<p>Especializado en la captura de recursos bentónicos, este buceador consume principalmente moluscos bivalvos y crustáceos marinos. Sus poderosas mandíbulas y una molleja especialmente musculosa le permiten engullir las conchas enteras y triturarlas con facilidad, cumpliendo una función ecológica determinante como regulador de las poblaciones de invertebrados del lecho marino. En pleno vuelo sobre el agua salada, la especie desvela el rasgo que le confiere su nombre: un espéculo o parche blanco resplandeciente en las plumas secundarias de las alas, que contrasta vivamente con la oscuridad de su cuerpo y funciona como un destello de cohesión social entre los miembros del grupo mientras navegan a escasa altura sobre las crestas marinas.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Plumaje del macho predominantemente negro con una pequeña y nítida mancha blanca en forma de media luna bajo el ojo.</li><li>Espéculo alar blanco puro en las plumas secundarias, claramente visible tanto en reposo sobre el agua como en vuelo.</li><li>Pico del macho abultado en la base, de color negro con tonos anaranjados y amarillos brillantes hacia el extremo.</li><li>Hembra de plumaje pardo oscuro con dos manchas blanquecinas difusas a los lados del rostro, una entre el pico y el ojo y otra en la zona auricular.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2498238"><img src="https://birds.yassfuentes.es/maps/whwsco3.png" alt="Distribución mundial de Melanitta fusca según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/whwsco3?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Melanitta_fusca">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/whwsco3/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=whwsco3&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Pato criollo (Cairina moschata)</title>
       <link>https://birds.yassfuentes.es/birds/musduc.html</link>
