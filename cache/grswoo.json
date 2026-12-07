@@ -1,0 +1,16 @@
+{
+  "description": "El pico picapinos es un pájaro carpintero de tamaño mediano, con un plumaje moteado de blanco y negro y una mancha roja en la parte inferior del vientre. Los machos y los ejemplares jóvenes presentan, además, marcas rojas en el cuello o en la cabeza. Esta especie se distribuye por toda la región paleártica, incluyendo partes del norte de África. En la mayor parte de su área de distribución es una especie sedentaria; sin embargo, en el norte, algunos individuos pueden migrar si escasean las piñas de las coníferas. Ciertos ejemplares muestran tendencia a desplazarse, lo que propició la recolonización de Irlanda durante la primera década del siglo XXI y la llegada de individuos divagantes a Norteamérica. El pico picapinos perfora los árboles para buscar alimento o excavar cavidades donde anidar; también utiliza el golpeteo rítmico para comunicarse o marcar su territorio. Al igual que otros pájaros carpinteros, posee adaptaciones anatómicas que le permiten soportar el esfuerzo físico derivado de esta acción de golpeteo.",
+  "description_source": "wikipedia",
+  "bow_intro": "",
+  "taxonomy": {},
+  "wikipedia_summary": "El pico picapinos es un pájaro carpintero de tamaño mediano, con un plumaje moteado de blanco y negro y una mancha roja en la parte inferior del vientre. Los machos y los ejemplares jóvenes presentan, además, marcas rojas en el cuello o en la cabeza. Esta especie se distribuye por toda la región paleártica, incluyendo partes del norte de África. En la mayor parte de su área de distribución es una especie sedentaria; sin embargo, en el norte, algunos individuos pueden migrar si escasean las piñas de las coníferas. Ciertos ejemplares muestran tendencia a desplazarse, lo que propició la recolonización de Irlanda durante la primera década del siglo XXI y la llegada de individuos divagantes a Norteamérica. El pico picapinos perfora los árboles para buscar alimento o excavar cavidades donde anidar; también utiliza el golpeteo rítmico para comunicarse o marcar su territorio. Al igual que otros pájaros carpinteros, posee adaptaciones anatómicas que le permiten soportar el esfuerzo físico derivado de esta acción de golpeteo.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Dendrocopos_major",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 2477968,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=2477968&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22681124"
+}

@@ -2623,6 +2623,17 @@
       "imageHeight": 1366,
       "photographer": "Manuel Raab",
       "attribution": "Manuel Raab / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "grswoo",
+      "comName": "Pico picapinos",
+      "sciName": "Dendrocopos major",
+      "date": "2026-12-07",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3152163/large.jpg",
+      "imageWidth": 900,
+      "imageHeight": 530,
+      "photographer": "Paul Cools",
+      "attribution": "Paul Cools / iNaturalist (CC BY-NC)"
     }
   ]
 }
