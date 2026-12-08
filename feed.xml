@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Mon, 07 Dec 2026 11:43:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 13:22:37 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Camachuelo común (Pyrrhula pyrrhula)</title>
+      <link>https://birds.yassfuentes.es/birds/eurbul.html</link>
+      <guid isPermaLink="false">bird-of-the-day-eurbul-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 13:22:37 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/342258029/large.jpeg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">yury-redkin / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/342258029/large.jpeg" />
+      <content:encoded><![CDATA[<p><small>№ 242 · 2026 · 12 · 08 · <a href="https://birds.yassfuentes.es/birds/eurbul.html">Ya publicada: 2026 · 07 · 26</a></small></p>
+<p><a href="https://birds.yassfuentes.es/birds/eurbul.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/342258029/large.jpeg" alt="Camachuelo común" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© yury-redkin / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Camachuelo común — <em>Pyrrhula pyrrhula</em></h2>
+<p><small><em>Fringillidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22720671">LC</a> · Preocupación Menor</small></p>
+<p>En los linderos de los bosques mixtos y en la quietud de los huertos de Europa y el Asia templada, habita un ave de una elegancia discreta: el <a href="https://birds.yassfuentes.es/birds/eurbul.html">Camachuelo Común</a> (<em>Pyrrhula pyrrhula</em>). A pesar de su plumaje llamativo, es una criatura cautelosa que prefiere pasar inadvertida entre el follaje denso. El macho es un verdadero espectáculo de color, luciendo un pecho y mejillas de un rosa intenso que contrasta con su espalda azul grisácea y una capucha de un negro azabache. La hembra, aunque de tonos más apagados y pardos, comparte esa misma capucha distintiva y un pico negro, corto y robusto, diseñado con precisión para su dieta especializada. Se les suele observar en parejas o en pequeños grupos familiares, moviéndose con una calma casi solemne entre los setos y las parcelas boscosas, evitando las prisas de otras especies más gregarias.</p>
+<p>Lo que hace verdaderamente singular al <a href="https://birds.yassfuentes.es/birds/eurbul.html">Camachuelo Común</a> es su comportamiento alimentario y su voz. A diferencia de otros fringílidos, rara vez se aventura en los comederos artificiales, prefiriendo buscar con paciencia brotes tiernos y frutos silvestres directamente de las ramas. Su presencia suele delatarse no por la vista, sino por el oído; emite un silbido suave, melancólico y algo lastimero que resuena con una pureza cristalina en el aire. En vuelo, revela un rasgo de campo inconfundible: una mancha blanca pura en el obispillo que destaca vivamente contra el resto de su plumaje. Con una población europea que se estima entre los quince y veintiocho millones de ejemplares, este habitante de los linderos desempeña un papel sutil pero constante en la dinámica de los bosques, recordándonos que la belleza más profunda a menudo requiere de una observación atenta y silenciosa.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Capucha negra azabache y pico negro, corto y de aspecto rechoncho.</li><li>Pecho y mejillas de un color rosado o rojizo vibrante en los machos.</li><li>Mancha blanca muy patente en el obispillo, especialmente visible durante el vuelo.</li><li>Canto característico consistente en un silbido suave, pausado y de tono melancólico.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2494543"><img src="https://birds.yassfuentes.es/maps/eurbul.png" alt="Distribución mundial de Pyrrhula pyrrhula según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/eurbul?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Pyrrhula_pyrrhula">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/eurbul/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=eurbul&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Pico picapinos (Dendrocopos major)</title>
       <link>https://birds.yassfuentes.es/birds/grswoo.html</link>
@@ -616,27 +637,6 @@
 <ul><li>Hábitos marcadamente terrestres, desplazándose a pie sobre el suelo de la selva.</li><li>Detección en el campo lograda principalmente por la identificación de su voz distintiva.</li><li>Plumaje críptico adaptado al camuflaje en la penumbra de la hojarasca.</li><li>Exclusivo del sotobosque de selvas siempreverdes de tierras bajas (tierra firme y zonas inundables).</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2484069"><img src="https://birds.yassfuentes.es/maps/rinant2.png" alt="Distribución mundial de Corythopis torquatus según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/rinant2?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Corythopis_torquatus">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/rinant2/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=rinant2&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gorrión Común (Passer domesticus)</title>
-      <link>https://birds.yassfuentes.es/birds/houspa.html</link>
-      <guid isPermaLink="false">bird-of-the-day-houspa-2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 09:05:51 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/4608133/large.jpg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">Ximo Galarza / iNaturalist (CC BY-NC-SA)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/4608133/large.jpg" />
-      <content:encoded><![CDATA[<p><small>№ 212 · 2026 · 11 · 08 · <a href="https://birds.yassfuentes.es/birds/houspa.html">Ya publicada: 2026 · 06 · 23</a></small></p>
-<p><a href="https://birds.yassfuentes.es/birds/houspa.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/4608133/large.jpg" alt="Gorrión Común" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© Ximo Galarza / iNaturalist (CC BY-NC-SA)</em></small></p>
-<h2>Gorrión Común — <em>Passer domesticus</em></h2>
-<p><small><em>Passeridae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/103818789">LC</a> · Preocupación Menor</small></p>
-<p>El <a href="https://birds.yassfuentes.es/birds/houspa.html">Gorrión Común</a> (<em>Passer domesticus</em>) es una de las aves más conocidas y adaptables del planeta. Esta pequeña especie paseriforme ha prosperado como comensal del ser humano, estableciéndose con gran éxito en entornos urbanos, vecindarios y áreas agrícolas, al tiempo que evita las masas forestales densas. Resulta cautivador observar cómo sus ruidosas bandadas se congregan en arbustos tupidos, desplazándose y vocalizando sin descanso entre la vegetación. Originario de Eurasia y el Norte de África, este pequeño pájaro ha sido introducido por la acción humana en zonas templadas de casi todos los continentes, con la única excepción de la Antártida.</p>
-<p>A pesar de ser considerado en ocasiones como una plaga agrícola o una especie molesta, el <a href="https://birds.yassfuentes.es/birds/houspa.html">Gorrión Común</a> ha demostrado ser un sujeto de inmenso valor para la ciencia. Su convivencia con el ser humano y su enorme plasticidad lo han convertido en un organismo modelo fundamental para investigar problemas biológicos generales, desde los mecanismos evolutivos hasta la regulación del metabolismo. En la dinámica social del grupo, el tamaño del babero negro del macho resulta clave, pues predice su dominancia frente a otros individuos. Aunque en Norteamérica es una especie introducida y no está estrechamente emparentada con las aves locales que reciben el mismo nombre común, su presencia global representa un notable testimonio de adaptabilidad.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Macho con un elegante babero negro en el pecho, nuca de color rufo brillante y alas en tonos marrones y caqui.</li><li>Hembra de plumaje marrón uniforme con partes inferiores gris pálido y una clara ceja sobre el ojo.</li><li>Comportamiento gregario, agrupándose en bandadas que se mueven y vocalizan activamente en arbustos densos.</li><li>Presencia fuertemente vinculada a zonas urbanas y construcciones humanas, evitando bosques densos.</li></ul>
-<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/5231190"><img src="https://birds.yassfuentes.es/maps/houspa.png" alt="Distribución mundial de Passer domesticus según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
-<p><small><a href="https://ebird.org/species/houspa?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Passer_domesticus">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/houspa/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=houspa&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
