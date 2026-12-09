@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Tue, 08 Dec 2026 13:22:37 +0000</pubDate>
+    <pubDate>Wed, 09 Dec 2026 15:00:08 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Pinzón real (Fringilla montifringilla)</title>
+      <link>https://birds.yassfuentes.es/birds/brambl.html</link>
+      <guid isPermaLink="false">bird-of-the-day-brambl-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:08 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/43710488/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Геннадий Колотин / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/43710488/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 243 · 2026 · 12 · 09 · <a href="https://birds.yassfuentes.es/birds/brambl.html">Ya publicada: 2026 · 04 · 17</a></small></p>
+<p><a href="https://birds.yassfuentes.es/birds/brambl.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/43710488/large.jpg" alt="Pinzón real" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Геннадий Колотин / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Pinzón real — <em>Fringilla montifringilla</em></h2>
+<p><small><em>Fringillidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22720041">LC</a> · Preocupación Menor</small></p>
+<p>El <a href="https://birds.yassfuentes.es/birds/brambl.html">Pinzón Real</a> (<em>Fringilla montifringilla</em>) es un viajero incansable que personifica el pulso de las estaciones en el hemisferio norte. Durante los meses estivales, esta ave habita los densos bosques de abedules de Escandinavia y las vastas extensiones de Rusia, donde la luz del sol apenas se oculta. Sin embargo, con la llegada de los primeros fríos, emprende una migración hacia el sur del continente europeo, buscando refugio en hábitats arbolados más amables, campos de cultivo y setos. Es en el invierno cuando su comportamiento social se vuelve más evidente; a diferencia de otros parientes más solitarios, el <a href="https://birds.yassfuentes.es/birds/brambl.html">Pinzón Real</a> tiene la asombrosa capacidad de congregarse en bandadas inmensas, a veces compuestas por miles de individuos, que se desplazan al unísono como una marea viviente sobre los campos en busca de sustento.</p>
+<p>Aunque a menudo se le confunde con su pariente cercano, el <a href="https://ebird.org/species/comcha?siteLanguage=es" target="_blank" rel="noopener">pinzón vulgar</a>, el <a href="https://birds.yassfuentes.es/birds/brambl.html">Pinzón Real</a> posee rasgos distintivos que revelan su identidad ante el observador atento. Su pecho de un naranja cálido contrasta con el vientre blanco puro, y en invierno, su pico adquiere una tonalidad amarillenta muy característica. Una de las curiosidades más fascinantes de esta especie es su estrecha relación con los hayedos; en años de gran producción de semillas de haya, las poblaciones pueden concentrarse de forma masiva en áreas específicas, desempeñando un papel crucial en la dinámica del bosque. Al levantar el vuelo, el <a href="https://birds.yassfuentes.es/birds/brambl.html">Pinzón Real</a> revela su secreto mejor guardado: un obispillo de un blanco níveo que brilla intensamente, permitiendo identificarlo incluso a distancia mientras se pierde entre la espesura de las ramas o cruza los cielos invernales.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Pecho de color naranja intenso que contrasta con un vientre blanco puro.</li><li>Obispillo blanco muy llamativo, especialmente visible cuando el ave emprende el vuelo.</li><li>Pico de color mayoritariamente amarillento durante los meses de invierno.</li><li>Cabeza con una coloración que varía entre el negro y un grisáceo moteado.</li><li>Alas oscuras con una franja alar superior naranja y una inferior blanquecina.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2494441"><img src="https://birds.yassfuentes.es/maps/brambl.png" alt="Distribución mundial de Fringilla montifringilla según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/brambl?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Fringilla_montifringilla">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/brambl/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=brambl&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Camachuelo común (Pyrrhula pyrrhula)</title>
       <link>https://birds.yassfuentes.es/birds/eurbul.html</link>
@@ -616,27 +637,6 @@
 <ul><li>Plumaje adulto con el vientre blanquecino finamente listado de oscuro y una mancha blanca muy característica en la espalda.</li><li>Banda oscura ancha a lo largo del borde posterior de las alas y cerca del extremo de la cola.</li><li>Alas relativamente anchas pero estilizadas, combinadas con una cola larga de extremo recto.</li><li>Borde anterior del ala en su parte inferior de tono oscuro contrastando con las plumas de vuelo más pálidas.</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/5844449"><img src="https://birds.yassfuentes.es/maps/boneag2.png" alt="Distribución mundial de Aquila fasciata según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/boneag2?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Aquila_fasciata">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/boneag2/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=boneag2&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Mosquero Terrestre Norteño (Corythopis torquatus)</title>
-      <link>https://birds.yassfuentes.es/birds/rinant2.html</link>
-      <guid isPermaLink="false">bird-of-the-day-rinant2-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 09:53:50 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/113229648/large.jpg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">Anderson Sandro / iNaturalist (CC BY-NC)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/113229648/large.jpg" />
-      <content:encoded><![CDATA[<p><small>№ 213 · 2026 · 11 · 09</small></p>
-<p><a href="https://birds.yassfuentes.es/birds/rinant2.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/113229648/large.jpg" alt="Mosquero Terrestre Norteño" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© Anderson Sandro / iNaturalist (CC BY-NC)</em></small></p>
-<h2>Mosquero Terrestre Norteño — <em>Corythopis torquatus</em></h2>
-<p><small><em>Tyrannidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22699061">LC</a> · Preocupación Menor</small></p>
-<p>En la penumbra del sotobosque amazónico y a lo largo del amplio escudo guayanés, habita un tiránido de hábitos verdaderamente singulares. El <a href="https://birds.yassfuentes.es/birds/rinant2.html">Mosquero Terrestre Norteño</a> (<em>Corythopis torquatus</em>) es un ave que ha abandonado la copa de los árboles para hacer del suelo húmedo su dominio exclusivo. A diferencia de la mayoría de sus parientes en la familia Tyrannidae, este pequeño paseriforme despliega su vida caminando entre la hojarasca de las selvas siempreverdes de tierras bajas, explorando tanto las zonas de tierra firme como aquellos terrenos que sufren inundaciones estacionales. Discreto y esquivo, su presencia suele pasar desapercibida a la vista, siendo registrado con regularidad casi únicamente por observadores familiarizados con su canto.</p>
-<p>Durante mucho tiempo, la inusual conducta terrestre del <a href="https://birds.yassfuentes.es/birds/rinant2.html">Mosquero Terrestre Norteño</a> desconcertó a la ciencia, llevándolo a ser clasificado erróneamente junto a los hormigueros de la familia Formicariidae o emparentado con los jejeneros del género Conopophaga. Aunque hoy se confirma su pertenencia a Tyrannidae, las relaciones evolutivas precisas dentro de su género aún se investigan, especialmente en comparación con su congénere, el <a href="https://ebird.org/species/souant1?siteLanguage=es" target="_blank" rel="noopener">Mosquero Terrestre Sureño</a> (<em>Corythopis delalandi</em>). Al forrajear constantemente en la capa vegetal, cumple un rol ecológico clave en el control de pequeños invertebrados del suelo forestal.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Hábitos marcadamente terrestres, desplazándose a pie sobre el suelo de la selva.</li><li>Detección en el campo lograda principalmente por la identificación de su voz distintiva.</li><li>Plumaje críptico adaptado al camuflaje en la penumbra de la hojarasca.</li><li>Exclusivo del sotobosque de selvas siempreverdes de tierras bajas (tierra firme y zonas inundables).</li></ul>
-<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2484069"><img src="https://birds.yassfuentes.es/maps/rinant2.png" alt="Distribución mundial de Corythopis torquatus según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
-<p><small><a href="https://ebird.org/species/rinant2?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Corythopis_torquatus">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/rinant2/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=rinant2&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

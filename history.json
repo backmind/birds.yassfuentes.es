@@ -2645,6 +2645,17 @@
       "imageHeight": 1366,
       "photographer": "yury-redkin",
       "attribution": "yury-redkin / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "brambl",
+      "comName": "Pinzón real",
+      "sciName": "Fringilla montifringilla",
+      "date": "2026-12-09",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43710488/large.jpg",
+      "imageWidth": 2000,
+      "imageHeight": 1519,
+      "photographer": "Геннадий Колотин",
+      "attribution": "Геннадий Колотин / iNaturalist (CC BY-NC)"
     }
   ]
 }
