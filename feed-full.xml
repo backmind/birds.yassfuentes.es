@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Fri, 11 Dec 2026 18:19:08 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 16:58:43 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed-full.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Polluela pintoja (Porzana porzana)</title>
+      <link>https://birds.yassfuentes.es/birds/spocra1.html</link>
+      <guid isPermaLink="false">bird-of-the-day-spocra1-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 16:58:43 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/41827491/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Dmitry Dubikovskiy / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/41827491/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 246 · 2026 · 12 · 12</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/spocra1.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/41827491/large.jpg" alt="Polluela pintoja" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Dmitry Dubikovskiy / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Polluela pintoja — <em>Porzana porzana</em></h2>
+<p><small><em>Rallidae</em> · <em>Gruiformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22692676">LC</a> · Preocupación Menor</small></p>
+<p>En la intrincada penumbra de los humedales y marjales de agua dulce se oculta la <a href="https://birds.yassfuentes.es/birds/spocra1.html">polluela pintoja</a> (<em>Porzana porzana</em>), una criatura fascinante y esquiva perteneciente a la familia Rallidae. Con un plumaje pardo oliváceo salpicado de diminutas motas blancas que imitan a la perfección las gotas de luz entre la vegetación palustre, esta pequeña ave pasa su existencia deslizándose con sigilo entre carrizos, espadañas y juncales densos. Rara vez se aventura en aguas abiertas o alza el vuelo a plena luz del día; en su lugar, se mueve con paso meticuloso y un cuerpo comprimido lateralmente, una adaptación anatómica perfecta para escurrirse sin esfuerzo por los pasadizos más angostos del pantano mientras busca invertebrados acuáticos, moluscos y semillas en el lodo blando.</p>
+<p>A pesar de su naturaleza retraída, la <a href="https://birds.yassfuentes.es/birds/spocra1.html">polluela pintoja</a> delata su presencia durante las noches de primavera con una de las manifestaciones sonoras más singulares del humedal. En la oscuridad, el macho emite un reclamo rítmico y penetrante, semejante al chasquido repetido de un látigo elástico o al goteo constante en una caverna, audible a cientos de metros de distancia. Esta discreta especie, que emprende asombrosas migraciones nocturnas de larga distancia entre sus áreas de cría en Eurasia y sus cuarteles de invernada en África y el sur de Asia, desempeña una valiosa función ecológica regulando poblaciones de invertebrados y sirviendo como un indicador sensible de la integridad hidrológica de los ecosistemas palustres.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Plumaje pardo oliváceo cubierto de pequeñas motas y estrías blancas en el pecho, cuello y dorso.</li><li>Pico corto y amarillento con una conspicua base de color rojo vivo.</li><li>Zona infracaudal de color ante ocre uniforme, contrastada y bien visible al mantener la cola erguida.</li><li>Reclamo nupcial nocturno inconfundible consistente en un chasquido rítmico, metálico y resonante: «juip... juip... juip».</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2474621"><img src="https://birds.yassfuentes.es/maps/spocra1.png" alt="Distribución mundial de Porzana porzana según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/spocra1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Porzana_porzana">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/spocra1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=spocra1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Reyezuelo sencillo (Regulus regulus)</title>
       <link>https://birds.yassfuentes.es/birds/goldcr1.html</link>

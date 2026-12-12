@@ -2678,6 +2678,17 @@
       "imageHeight": 900,
       "photographer": "Dave Curtis",
       "attribution": "Dave Curtis / iNaturalist (CC BY-NC-ND)"
+    },
+    {
+      "speciesCode": "spocra1",
+      "comName": "Polluela pintoja",
+      "sciName": "Porzana porzana",
+      "date": "2026-12-12",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41827491/large.jpg",
+      "imageWidth": 1400,
+      "imageHeight": 933,
+      "photographer": "Dmitry Dubikovskiy",
+      "attribution": "Dmitry Dubikovskiy / iNaturalist (CC BY-NC)"
     }
   ]
 }
