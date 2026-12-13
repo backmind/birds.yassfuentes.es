@@ -2689,6 +2689,17 @@
       "imageHeight": 933,
       "photographer": "Dmitry Dubikovskiy",
       "attribution": "Dmitry Dubikovskiy / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "wemhar1",
+      "comName": "Aguilucho lagunero occidental",
+      "sciName": "Circus aeruginosus",
+      "date": "2026-12-13",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113786815/large.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 684,
+      "photographer": "Radovan Václav",
+      "attribution": "Radovan Václav / iNaturalist (CC BY-NC)"
     }
   ]
 }
