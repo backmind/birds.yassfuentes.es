@@ -5,10 +5,28 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Sun, 13 Dec 2026 16:08:03 +0000</pubDate>
+    <pubDate>Mon, 14 Dec 2026 17:37:07 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed-full.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Carbonerito elegante (Leptopoecile elegans)</title>
+      <link>https://birds.yassfuentes.es/birds/crtwar1.html</link>
+      <guid isPermaLink="false">bird-of-the-day-crtwar1-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 17:37:07 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/612979684/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">管牧山 / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/612979684/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 248 · 2026 · 12 · 14</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/crtwar1.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/612979684/large.jpg" alt="Carbonerito elegante" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© 管牧山 / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Carbonerito elegante — <em>Leptopoecile elegans</em></h2>
+<p><small><em>Aegithalidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22715190">LC</a> · Preocupación Menor</small></p>
+<p>El <a href="https://birds.yassfuentes.es/birds/crtwar1.html">carbonerito elegante</a> es una especie de ave paseriforme perteneciente a la familia Aegithalidae nativa de China y parcialmente de la India. Su hábitat natural es el bosque boreal.</p>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2493437"><img src="https://birds.yassfuentes.es/maps/crtwar1.png" alt="Distribución mundial de Leptopoecile elegans según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/crtwar1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Leptopoecile_elegans">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/crtwar1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=crtwar1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Aguilucho lagunero occidental (Circus aeruginosus)</title>
       <link>https://birds.yassfuentes.es/birds/wemhar1.html</link>

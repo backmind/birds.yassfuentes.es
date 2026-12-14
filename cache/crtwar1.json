@@ -1,0 +1,16 @@
+{
+  "description": "El carbonerito elegante es una especie de ave paseriforme perteneciente a la familia Aegithalidae nativa de China y parcialmente de la India. Su hábitat natural es el bosque boreal.",
+  "description_source": "wikipedia",
+  "bow_intro": "",
+  "taxonomy": {},
+  "wikipedia_summary": "El carbonerito elegante es una especie de ave paseriforme perteneciente a la familia Aegithalidae nativa de China y parcialmente de la India. Su hábitat natural es el bosque boreal.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Leptopoecile_elegans",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 2493437,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=2493437&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22715190"
+}
