@@ -1,0 +1,11 @@
+{
+  "prose": "En las remotas altitudes de las cordilleras de Asia oriental, entre los densos bosques boreales de coníferas y los matorrales subalpinos de China y el extremo norte de la India, habita una criatura diminuta pero de una belleza sorprendente: el carbonerito elegante (*Leptopoecile elegans*). Perteneciente a la familia Aegithalidae, esta pequeña joya alada desafía los rigores del clima de montaña moviéndose incansablemente entre las ramas cubiertas de líquenes. Su silueta menuda y su agilidad recuerdan a las de sus parientes cercanos, mientras inspecciona meticulosamente cada hendidura de la corteza y las acículas de los abetos en busca de diminutos artrópodos. Es un ave de una vivacidad incansable, que llena de movimiento los silenciosos y fríos bosques montanos.\n\nLo que verdaderamente distingue al carbonerito elegante dentro de su estirpe es su extraordinario despliegue cromático, sumamente llamativo para un habitante de latitudes y altitudes tan severas. Los machos hacen gala de una cresta bien definida y matices irisados que combinan tonos violáceos, azulados y rosáceos sobre el plumaje, un rasgo inusual entre las aves de su grupo. En estos ecosistemas boreales y subalpinos, cumple una función ecológica esencial como depredador y controlador natural de poblaciones de pequeños invertebrados. Durante las estaciones más gélidas, su supervivencia depende de su infatigable forrajeo, demostrando una admirable resistencia biológica en un entorno donde pocos paseriformes de su tamaño logran prosperar.",
+  "identification": [
+    "Tamaño diminuto con silueta compacta y cola delgada y proporcionada.",
+    "Cresta eréctil bien definida en la parte superior de la cabeza, de tonos ante leonados.",
+    "Plumaje del macho muy colorido, con reflejos irisados en tonos azul violáceo y rosado en el obispillo y las partes inferiores.",
+    "Hembras con un patrón de coloración más apagado y críptico, carentes del brillo purpúreo distintivo de los machos."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-15T02:11:31Z"
+}
