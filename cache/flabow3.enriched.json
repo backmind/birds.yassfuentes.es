@@ -1,0 +1,11 @@
+{
+  "prose": "En las densas y húmedas selvas tropicales del oeste de Nueva Guinea habita una criatura de un cromatismo deslumbrante: el pergolero áureo (Sericulus aureus). Perteneciente a la singular familia Ptilonorhynchidae, este paseriforme destaca por un dimorfismo sexual extraordinario. Mientras la hembra viste tonos crípticos y discretos que la protegen de los depredadores entre la espesura, el macho maduro luce un plumaje de un amarillo dorado y encendido en la corona y el dorso, el cual contrasta con su máscara facial oscura y el negro profundo de sus alas. En el interior del bosque, este habitante arborícola se desplaza con agilidad en busca de frutos e invertebrados, revelándose como una de las joyas visuales más llamativas de las selvas de Australasia.\n\nEl aspecto más fascinante de su biología se manifiesta durante la época reproductiva, cuando los machos se convierten en consumados constructores. En lugar de limitarse a exhibir su plumaje, el pergolero áureo despeja una pequeña porción del suelo forestal y levanta una avenida nupcial formada por dos muros paralelos de ramitas erguidas, decorando el entorno para captar la atención de las hembras. Durante décadas, la ciencia lo consideró conespecífico del pergolero flamígero, hasta que los estudios confirmaron su identidad como una especie plenamente diferenciada. Más allá de su sofisticada cultura de cortejo, desempeña un papel ecológico fundamental en su ecosistema al actuar como un eficiente dispersor de semillas de árboles y arbustos de la pluviselva papú.",
+  "identification": [
+    "Macho con corona, manto y dorso de un amarillo dorado brillante, contrastando con una marcada máscara facial oscura.",
+    "Alas y cola de color negro azabache en los machos adultos.",
+    "Hembra con un plumaje predominantemente pardo y oliváceo en las partes superiores, adaptado al camuflaje.",
+    "Construcción en el suelo forestal de una pérgola de cortejo formada por dos paredes paralelas de ramitas finas."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-16T02:32:17Z"
+}

@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Tue, 15 Dec 2026 02:10:34 +0000</pubDate>
+    <pubDate>Wed, 16 Dec 2026 02:28:17 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Pergolero áureo (Sericulus aureus)</title>
+      <link>https://birds.yassfuentes.es/birds/flabow3.html</link>
+      <guid isPermaLink="false">bird-of-the-day-flabow3-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 02:28:17 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/59586574/large.png" medium="image" type="image/png">
+        <media:credit role="photographer">Ben Tsai蔡維哲 / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/59586574/large.png" />
+      <content:encoded><![CDATA[<p><small>№ 250 · 2026 · 12 · 16</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/flabow3.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/59586574/large.png" alt="Pergolero áureo" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Ben Tsai蔡維哲 / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Pergolero áureo — <em>Sericulus aureus</em></h2>
+<p><small><em>Ptilonorhynchidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/103683932">LC</a> · Preocupación Menor</small></p>
+<p>En las densas y húmedas selvas tropicales del oeste de Nueva Guinea habita una criatura de un cromatismo deslumbrante: el <a href="https://birds.yassfuentes.es/birds/flabow3.html">pergolero áureo</a> (<em>Sericulus aureus</em>). Perteneciente a la singular familia Ptilonorhynchidae, este paseriforme destaca por un dimorfismo sexual extraordinario. Mientras la hembra viste tonos crípticos y discretos que la protegen de los depredadores entre la espesura, el macho maduro luce un plumaje de un amarillo dorado y encendido en la corona y el dorso, el cual contrasta con su máscara facial oscura y el negro profundo de sus alas. En el interior del bosque, este habitante arborícola se desplaza con agilidad en busca de frutos e invertebrados, revelándose como una de las joyas visuales más llamativas de las selvas de Australasia.</p>
+<p>El aspecto más fascinante de su biología se manifiesta durante la época reproductiva, cuando los machos se convierten en consumados constructores. En lugar de limitarse a exhibir su plumaje, el <a href="https://birds.yassfuentes.es/birds/flabow3.html">pergolero áureo</a> despeja una pequeña porción del suelo forestal y levanta una avenida nupcial formada por dos muros paralelos de ramitas erguidas, decorando el entorno para captar la atención de las hembras. Durante décadas, la ciencia lo consideró conespecífico del <a href="https://ebird.org/species/flabow2?siteLanguage=es" target="_blank" rel="noopener">pergolero flamígero</a>, hasta que los estudios confirmaron su identidad como una especie plenamente diferenciada. Más allá de su sofisticada cultura de cortejo, desempeña un papel ecológico fundamental en su ecosistema al actuar como un eficiente dispersor de semillas de árboles y arbustos de la pluviselva papú.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Macho con corona, manto y dorso de un amarillo dorado brillante, contrastando con una marcada máscara facial oscura.</li><li>Alas y cola de color negro azabache en los machos adultos.</li><li>Hembra con un plumaje predominantemente pardo y oliváceo en las partes superiores, adaptado al camuflaje.</li><li>Construcción en el suelo forestal de una pérgola de cortejo formada por dos paredes paralelas de ramitas finas.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2494815"><img src="https://birds.yassfuentes.es/maps/flabow3.png" alt="Distribución mundial de Sericulus aureus según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/flabow3?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Sericulus_aureus">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/flabow3/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=flabow3&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Porrón europeo (Aythya ferina)</title>
       <link>https://birds.yassfuentes.es/birds/compoc.html</link>
@@ -616,27 +637,6 @@
 <ul><li>Cola de color naranja brillante en ambos sexos, muy conspicua durante el vuelo o al abrirse.</li><li>Macho con plumaje general de tono negro pizarroso; hembra de tono gris ahumado.</li><li>Postura erguida característica al posarse sobre el suelo o pequeñas atalayas.</li><li>Costumbre de cantar desde posaderos prominentes como esquinas de edificios, rocas o canteras.</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/5739315"><img src="https://birds.yassfuentes.es/maps/blared1.png" alt="Distribución mundial de Phoenicurus ochruros según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/blared1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Phoenicurus_ochruros">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/blared1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=blared1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Pardela Capirotada (Ardenna gravis)</title>
-      <link>https://birds.yassfuentes.es/birds/greshe.html</link>
-      <guid isPermaLink="false">bird-of-the-day-greshe-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 09:51:36 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/2415474/large.jpg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">Fyn Kynd / iNaturalist (CC BY-SA)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/2415474/large.jpg" />
-      <content:encoded><![CDATA[<p><small>№ 220 · 2026 · 11 · 16</small></p>
-<p><a href="https://birds.yassfuentes.es/birds/greshe.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/2415474/large.jpg" alt="Pardela Capirotada" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© Fyn Kynd / iNaturalist (CC BY-SA)</em></small></p>
-<h2>Pardela Capirotada — <em>Ardenna gravis</em></h2>
-<p><small><em>Procellariidae</em> · <em>Procellariiformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22698201">LC</a> · Preocupación Menor</small></p>
-<p>Sobre las inmensas y agitadas aguas del Océano Atlántico planea con sublime elegancia la <a href="https://birds.yassfuentes.es/birds/greshe.html">Pardela Capirotada</a> (<em>Ardenna gravis</em>). Esta incansable ave pelágica pasa la mayor parte de su existencia en alta mar, dominando los vientos mediante un vuelo rasante en el que roza apenas la cresta de las olas. Su ciclo vital comprende una de las migraciones trans-ecuatoriales más extraordinarias del planeta: tras criar en remotas islas del Atlántico Sur, como el archipiélago de Tristán de Acuña, emprende un viaje épico hacia el Atlántico Norte para aprovechar la gran abundancia de alimento durante el verano boreal, recorriendo miles de kilómetros en un patrón circular a lo largo de todo el océano.</p>
-<p>La vida de la <a href="https://birds.yassfuentes.es/birds/greshe.html">pardela capirotada</a> está profundamente ligada al dominio marino. Excelente buceadora, se impulsa bajo la superficie utilizando sus alas como aletas para perseguir peces y calamares a considerable profundidad. En tierra firme, a la que acude únicamente para nidificar en galerías subterráneas, muestra una conducta cauta y nocturna para evitar la presencia de depredadores. Su función ecológica es clave, actuando como un conector de nutrientes y energía entre los ecosistemas marinos de ambos hemisferios del planeta.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Píleo pardo oscuro que contrasta marcadamente con las mejillas y el cuello blancos, dando la apariencia de llevar un capuchón.</li><li>Partes superiores de tono pardo grisáceo e inferiores predominantemente blancas, con un parche oscuro característico en el vientre.</li><li>Vuelo ágil y ladeado sobre las olas, alternando aleteos rápidos con prolongados planeos.</li><li>Pico fino, oscuro y ganchudo, provisto de tubos nasales visibles en la base superior.</li></ul>
-<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/8596590"><img src="https://birds.yassfuentes.es/maps/greshe.png" alt="Distribución mundial de Ardenna gravis según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
-<p><small><a href="https://ebird.org/species/greshe?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Ardenna_gravis">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/greshe/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=greshe&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -2722,6 +2722,17 @@
       "imageHeight": 1365,
       "photographer": "Erik Eckstein",
       "attribution": "Erik Eckstein / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "flabow3",
+      "comName": "Pergolero áureo",
+      "sciName": "Sericulus aureus",
+      "date": "2026-12-16",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59586574/large.png",
+      "imageWidth": 1905,
+      "imageHeight": 1003,
+      "photographer": "Ben Tsai蔡維哲",
+      "attribution": "Ben Tsai蔡維哲 / iNaturalist (CC BY-NC)"
     }
   ]
 }
