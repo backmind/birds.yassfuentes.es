@@ -1,0 +1,16 @@
+{
+  "description": "El ruiseñor gorginegro es una especie de ave paseriforme de la familia Muscicapidae propia de Asia oriental. Cría en el centro y norte de China, pero sus zonas de invernada no se conocen con exactitud. La especie ha sido observada como divagante en el noroeste de Tailandia. Su hábitat natural son matorrales de bambú en los bosques de coníferas, a unas altitudes de alrededor de 3000 a 3400 metros sobre el nivel del mar. El ruiseñor gorginegro se encuentra amenazado por la pérdida de hábitat.",
+  "description_source": "wikipedia",
+  "bow_intro": "",
+  "taxonomy": {},
+  "wikipedia_summary": "El ruiseñor gorginegro es una especie de ave paseriforme de la familia Muscicapidae propia de Asia oriental. Cría en el centro y norte de China, pero sus zonas de invernada no se conocen con exactitud. La especie ha sido observada como divagante en el noroeste de Tailandia. Su hábitat natural son matorrales de bambú en los bosques de coníferas, a unas altitudes de alrededor de 3000 a 3400 metros sobre el nivel del mar. El ruiseñor gorginegro se encuentra amenazado por la pérdida de hábitat.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Calliope_obscura",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 6090086,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=6090086&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "VU",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22709717"
+}

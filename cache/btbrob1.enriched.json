@@ -1,0 +1,11 @@
+{
+  "prose": "En las laderas escarpadas del centro y norte de China, donde los bosques de coníferas albergan intrincados matorrales de bambú a altitudes de entre 3000 y 3400 metros sobre el nivel del mar, habita una criatura fascinante: el Ruiseñor gorjinegro (Calliope obscura). Este pequeño paseriforme de la familia Muscicapidae se desenvuelve con sigilo entre la densidad del sotobosque de montaña. Su vida transcurre en la penumbra de la vegetación, donde busca refugio y alimento, haciendo de estos fríos hábitats de gran altitud su territorio de cría durante los meses de reproducción.\n\nEl Ruiseñor gorjinegro encierra uno de los mayores enigmas para la ornitología de Asia oriental, pues sus zonas de invernada definitivas permanecen rodeadas de misterio. Apenas se registran avistamientos aislados fuera de sus áreas reproductivas en territorio chino, habiendo sido registrado muy raramente como divagante en el noroeste de Tailandia. Desafortunadamente, la alteración y pérdida de su hábitat natural amenazan a esta esquiva ave. Preservar los bosques de coníferas y los bambusales montañosos resulta vital para garantizar la supervivencia de una especie que aún guarda grandes secretos por descubrir.",
+  "identification": [
+    "Mancha de color negro intenso en la garganta del macho",
+    "Plumaje de tonos oscuros y sobrios que favorece el camuflaje en la vegetación densa",
+    "Silueta pequeña y ágil, característica de los paseriformes de la familia Muscicapidae",
+    "Asociación estricta a matorrales de bambú en bosques de coníferas de alta montaña (3000 a 3400 msnm)"
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-17T08:40:12Z"
+}
