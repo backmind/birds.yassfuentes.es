@@ -2744,6 +2744,17 @@
       "imageHeight": 1151,
       "photographer": "Chen Zhiyang",
       "attribution": "Chen Zhiyang / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "piecro1",
+      "comName": "Cuervo pío",
+      "sciName": "Corvus albus",
+      "date": "2026-12-18",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97133267/large.jpg",
+      "imageWidth": 1000,
+      "imageHeight": 750,
+      "photographer": "cabrochu",
+      "attribution": "cabrochu / iNaturalist (CC BY-NC)"
     }
   ]
 }

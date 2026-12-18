@@ -1,0 +1,11 @@
+{
+  "prose": "El cuervo pío (Corvus albus) es una de las aves más familiares y carismáticas que surcan los cielos del África subsahariana. Con un tamaño similar o ligeramente mayor al de la corneja europea, este miembro de la familia de los córvidos destaca de inmediato por un llamativo diseño cromático: su plumaje negro profundo contrasta de manera limpia y rotunda con un amplio manto y pecho de un blanco níveo. Es una criatura sumamente adaptable que habita sabanas abiertas, zonas agrícolas, riberas y poblados humanos, evitando únicamente las selvas tropicales más densas y los desiertos más rigurosos. Ya sea en solitario, en parejas territoriales o en pequeñas bandadas, el cuervo pío patrulla el terreno con pasos firmes y un vuelo directo y regular, siempre alerta ante cualquier oportunidad alimentaria gracias a su agudo sentido de la observación.\n\nEn el plano ecológico, cumple un papel esencial como saneador del entorno gracias a su condición de omnívoro oportunista. Su dieta abarca desde semillas, frutos caídos e insectos hasta pequeños reptiles y restos de carroña, contribuyendo de forma activa al reciclaje de nutrientes en el paisaje africano. Como muchos otros miembros de su familia, el cuervo pío exhibe una notable agudeza cognitiva, aprendiendo con rapidez las rutinas humanas y mostrando conductas ingeniosas para acceder a alimentos protegidos o escondidos. Al caer la tarde, suele reunirse en dormideros comunales donde decenas de ejemplares comparten árboles altos o estructuras artificiales, llenando el aire crepuscular con un repertorio de graznidos secos y profundos antes de sumirse en el reposo.",
+  "identification": [
+    "Plumaje negro lustroso en cabeza, alas, lomo y cola, interrumpido por un ancho collar nucal y un pecho completamente blancos.",
+    "Pico negro, grueso y moderadamente curvado hacia el extremo, adaptado a una dieta generalista.",
+    "Tamaño mediano a grande, de unos 45 a 50 cm de longitud, con una silueta corpulenta típica de los córvidos.",
+    "Vocalizaciones ásperas y guturales, con graznidos nasales y resonantes que emite tanto posado como en vuelo."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-18T08:25:48Z"
+}
