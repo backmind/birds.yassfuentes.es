@@ -2755,6 +2755,17 @@
       "imageHeight": 750,
       "photographer": "cabrochu",
       "attribution": "cabrochu / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "afbtit2",
+      "comName": "Herrerillo canario",
+      "sciName": "Cyanistes teneriffae",
+      "date": "2026-12-19",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344814501/large.jpg",
+      "imageWidth": 1213,
+      "imageHeight": 910,
+      "photographer": "Carlo",
+      "attribution": "Carlo / iNaturalist (CC BY-NC)"
     }
   ]
 }

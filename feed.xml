@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Fri, 18 Dec 2026 08:25:08 +0000</pubDate>
+    <pubDate>Sat, 19 Dec 2026 08:01:19 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Herrerillo canario (Cyanistes teneriffae)</title>
+      <link>https://birds.yassfuentes.es/birds/afbtit2.html</link>
+      <guid isPermaLink="false">bird-of-the-day-afbtit2-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 08:01:19 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/344814501/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Carlo / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/344814501/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 253 · 2026 · 12 · 19 · <a href="https://birds.yassfuentes.es/birds/afbtit2.html">Ya publicada: 2026 · 04 · 23</a></small></p>
+<p><a href="https://birds.yassfuentes.es/birds/afbtit2.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/344814501/large.jpg" alt="Herrerillo canario" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Carlo / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Herrerillo canario — <em>Cyanistes teneriffae</em></h2>
+<p><small><em>Paridae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/103761672">LC</a> · Preocupación Menor</small></p>
+<p>En los archipiélagos atlánticos y a lo largo del norte de África, habita una criatura de una vivacidad asombrosa: el <a href="https://birds.yassfuentes.es/birds/afbtit2.html">Herrerillo Canario</a> (<em>Cyanistes teneriffae</em>). Este pequeño paseriforme, aunque emparentado con el <a href="https://birds.yassfuentes.es/birds/blutit.html">herrerillo común</a> europeo, posee una identidad cromática propia y profunda. Se le encuentra frecuentando tanto los frondosos bosques de laurisilva y pinares como los jardines más cercanos a la actividad humana. Su comportamiento es una exhibición de agilidad constante; se desplaza entre las ramas con movimientos nerviosos y precisos, a menudo colgándose boca abajo para inspeccionar el envés de las hojas en busca de pequeños insectos. Lo que hace a esta especie verdaderamente notable es su adaptación a los ecosistemas insulares, donde ha evolucionado en una serie de subespecies distintas, cada una ajustada a las particularidades de su entorno específico.</p>
+<p>La paleta de colores del <a href="https://birds.yassfuentes.es/birds/afbtit2.html">Herrerillo Canario</a> es un testimonio de su singularidad, con un azul índigo en el píleo y el dorso mucho más oscuro e intenso que el de sus parientes continentales, careciendo por completo de los tonos verdosos habituales en otras especies de la familia Paridae. Un aspecto fascinante de su biología es la extraordinaria diversidad de su lenguaje. Los cantos y reclamos varían de forma drástica entre las diferentes islas, creando dialectos locales que los ornitólogos estudian con fascinación. Como incansable insectívoro, desempeña un papel ecológico vital en el control de poblaciones de invertebrados, manteniendo el equilibrio en los ecosistemas donde habita. Su presencia es un recordatorio de cómo el aislamiento geográfico puede esculpir la evolución, dando lugar a formas de vida que son, a la vez, familiares y profundamente únicas.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Píleo y partes superiores de un azul índigo intenso, notablemente más oscuro que en el herrerillo común.</li><li>Ausencia total de tonos verdes en el plumaje del dorso.</li><li>Brida o línea ocular más pálida y estrecha que en especies similares.</li><li>Gran variabilidad en el canto, con repertorios que cambian significativamente entre las distintas subespecies insulares.</li><li>Algunas poblaciones carecen de la franja blanca característica en las alas.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/7341849"><img src="https://birds.yassfuentes.es/maps/afbtit2.png" alt="Distribución mundial de Cyanistes teneriffae según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/afbtit2?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Cyanistes_teneriffae">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/afbtit2/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=afbtit2&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Cuervo pío (Corvus albus)</title>
       <link>https://birds.yassfuentes.es/birds/piecro1.html</link>
@@ -617,26 +638,6 @@
 <ul><li>Tamaño muy reducido con silueta redondeada y cola extremadamente corta.</li><li>Plumaje pardo castaño con distintivo patron de finas barras oscuras en las alas y la cola.</li><li>Garganta y pecho salpicados de pecas o motas blanquecinas contrastantes.</li><li>Comportamiento de desplazamiento bajo, moviéndose casi siempre a nivel del suelo o entre matorrales tupidos.</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2492924"><img src="https://birds.yassfuentes.es/maps/bwwbab1.png" alt="Distribución mundial de Spelaeornis troglodytoides según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/bwwbab1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Spelaeornis_troglodytoides">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/bwwbab1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=bwwbab1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Avetorillo común (Botaurus minutus)</title>
-      <link>https://birds.yassfuentes.es/birds/litbit1.html</link>
-      <guid isPermaLink="false">bird-of-the-day-litbit1-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 10:27:36 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/523072440/large.jpg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">Oleg / iNaturalist (CC BY-NC)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/523072440/large.jpg" />
-      <content:encoded><![CDATA[<p><small>№ 223 · 2026 · 11 · 19 · <a href="https://birds.yassfuentes.es/birds/litbit1.html">Ya publicada: 2026 · 07 · 13</a></small></p>
-<p><a href="https://birds.yassfuentes.es/birds/litbit1.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/523072440/large.jpg" alt="Avetorillo común" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© Oleg / iNaturalist (CC BY-NC)</em></small></p>
-<h2>Avetorillo común — <em>Botaurus minutus</em></h2>
-<p><small><em>Ardeidae</em> · <em>Pelecaniformes</em></small></p>
-<p>El <a href="https://birds.yassfuentes.es/birds/litbit1.html">Avetorillo Común</a> (<em>Botaurus minutus</em>) es una de las garzas más pequeñas y discretas que habitan los humedales de agua dulce. Su vida transcurre en la penumbra de los densos cañaverales, donde se desplaza con una agilidad asombrosa, trepando por los tallos de las plantas acuáticas en lugar de vadear por el lodo como sus parientes de mayor tamaño. Es un ave de hábitos reservados, un maestro del ocultamiento que a menudo pasa desapercibido para el observador casual. Durante los meses cálidos, se establece en marismas y zonas de vegetación palustre, pero al llegar el invierno, emprende un largo viaje migratorio hacia el continente africano. Su presencia se revela con mayor frecuencia durante el amanecer o el crepúsculo, cuando realiza vuelos cortos y bajos sobre la superficie de las cañas, mostrando una silueta compacta y decidida.</p>
-<p>Lo que hace verdaderamente fascinante a esta especie es su capacidad de mimetismo. Ante una posible amenaza, el <a href="https://birds.yassfuentes.es/birds/litbit1.html">Avetorillo Común</a> estira su cuello y apunta con el pico hacia el cielo, permaneciendo inmóvil para confundirse con las cañas secas que lo rodean. El dimorfismo sexual es evidente en su plumaje: mientras que el macho luce un dorso oscuro y contrastado, la hembra presenta tonos más pardos y rayados que favorecen su camuflaje durante la incubación. Se alimenta principalmente de pequeños peces, anfibios e insectos acuáticos, acechando pacientemente desde los bordes de la vegetación. Como depredador especializado, desempeña un papel crucial en el equilibrio de los ecosistemas acuáticos, controlando las poblaciones de invertebrados y pequeños vertebrados en los rincones más densos del humedal.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Garza de tamaño muy pequeño con un tono general ocre amarillento y píleo oscuro.</li><li>Gran panel pálido en la parte superior del ala, claramente visible cuando el ave está en vuelo.</li><li>Marcado dimorfismo sexual: el macho tiene el dorso oscuro y liso, mientras que la hembra lo tiene rayado.</li><li>Hábito de posarse de forma elevada entre las cañas en lugar de permanecer en el suelo.</li></ul>
-<p><small><a href="https://ebird.org/species/litbit1?siteLanguage=es">eBird</a> · <a href="https://en.wikipedia.org/wiki/Little_bittern">Wikipedia (en)</a> · <a href="https://birdsoftheworld.org/bow/species/litbit1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=litbit1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
