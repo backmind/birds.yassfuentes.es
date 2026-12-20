@@ -1,0 +1,16 @@
+{
+  "description": "El chorlito dorado, chorlito dorado común o chorlito dorado europeo es un chorlito de gran tamaño. La especie es similar a los otros dos chorlitos dorados: el chorlito dorado americano y el chorlito dorado del Pacífico, que son más pequeños, esbeltos y con patas relativamente más largas que el chorlito dorado común. Las especies americanas tienen axilas grises y no blancas.",
+  "description_source": "wikipedia",
+  "bow_intro": "",
+  "taxonomy": {},
+  "wikipedia_summary": "El chorlito dorado, chorlito dorado común o chorlito dorado europeo es un chorlito de gran tamaño. La especie es similar a los otros dos chorlitos dorados: el chorlito dorado americano y el chorlito dorado del Pacífico, que son más pequeños, esbeltos y con patas relativamente más largas que el chorlito dorado común. Las especies americanas tienen axilas grises y no blancas.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Pluvialis_apricaria",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 2480332,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=2480332&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22693727"
+}

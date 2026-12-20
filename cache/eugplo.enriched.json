@@ -1,0 +1,11 @@
+{
+  "prose": "El Chorlito dorado europeo (Pluvialis apricaria) es una de las aves limícolas más emblemáticas de las latitudes septentrionales. Durante los meses de reproducción, esta ave de robusta contextura habita las vastas turberas, brezales y tundras del norte de Europa y del Ártico, donde su plumaje estival despliega un deslumbrante mosaico de dorados y negros, enmarcado por una nítida franja blanca que rodea el rostro y el pecho. Al llegar el invierno, emprende migraciones hacia latitudes más templadas de Europa meridional y el norte de África, congregándose en grandes bandadas sobre campos de cultivo, pastizales y llanuras costeras. Su vuelo es potente, rápido y directo, ejecutando espectaculares maniobras coordinadas en el cielo que recuerdan al movimiento fluido de una sola criatura ante la amenaza de un depredador.\n\nMás allá de su belleza estacional, el Chorlito dorado europeo guarda una curiosidad histórica fascinante: la idea de crear el libro de los récords Guinness nació a raíz de una discusión en el siglo XX sobre si esta especie era el ave de caza más rápida de Europa. En su ecosistema, cumple un rol fundamental como regulador de poblaciones de invertebrados, forrajeando lombrices, escarabajos y arañas mediante la clásica técnica de pausa y avance sobre el suelo. A diferencia del Chorlito dorado americano y del Chorlito dorado del Pacífico, especies ligeramente más pequeñas, estilizadas y con patas más largas, el Chorlito dorado europeo exhibe axilas de un blanco puro al desplegar las alas en vuelo, un rasgo inconfundible para el observador atento.",
+  "identification": [
+    "Dorso salpicado de manchas doradas y negras, con rostro y pecho negros en plumaje nupcial",
+    "Axilas de color blanco puro visibles en el reverso de las alas durante el vuelo",
+    "Estructura corporal más robusta y patas proporcionalmente más cortas que sus parientes americanos y asiáticos",
+    "Reclamo melancólico y lastimero emitido en una sola sílaba que resuena a gran distancia"
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-20T08:24:25Z"
+}
