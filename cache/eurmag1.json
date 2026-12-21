@@ -1,0 +1,16 @@
+{
+  "description": "La urraca común, también conocida como picaza, picaraza, marica, pega, o hurraca, es una especie de ave paseriforme de la familia Corvidae que habita en Eurasia. Es una de las aves más comunes en Europa, habita hasta una altitud no superior a los 1500 m s. n. m.",
+  "description_source": "wikipedia",
+  "bow_intro": "El Eurasian Magpie es sin duda una de las aves más familiares de Europa, aunque su distribución se extiende mucho más allá de las fronteras del continente, hacia el este hasta el Mar de Okhotsk, en el extremo noreste de Rusia. La especie es común en muchas zonas urbanas, especialmente en Europa Occidental, y es omnipresente, ruidosa, inteligente y atractiva. Se da en casi todos los tipos de campo abierto con plantaciones de árboles, jardines, parques y bosques, construyendo impresionantes nidos en los árboles más grandes, pero en las zonas sin árboles, como las estepas de Turquía, las torres de alta tensión y otras infraestructuras construidas por el hombre sirven al mismo propósito. Con su cola larga y ancha, sus alas cortas, su plumaje blanco y negro brillante y sus característicos reclamos metálicos, es improbable que el Eurasian Magpie se confunda con ninguna otra ave en la mayor parte de su área de distribución. Esta especie ha tenido una compleja historia taxonómica. Está estrechamente emparentada con todas las especies de Oriental Magpie ( Pica serica ) , Black-billed Magpie ( Pica hudsonia ) , Yellow-billed Magpie ( Pica nuttalli ) y Asir Magpie ( Pica asirensis ) , y antiguamente se la trataba como conespecífica de ellas. Mientras que muchas listas taxonómicas tratan cada vez más a cada una de ellas como especies separadas, como en este caso, algunas autoridades siguen tratando a todos los taxones del género Pica (a excepción de la norteamericana Yellow-billed Magpie ) como una sola especie. La Eurasian Magpie tiene seis subespecies reconocidas divididas en tres grupos: \"ibérica\", que se encuentra en la Península Ibérica, \"euroasiática\", distribuida por gran parte del resto de Europa y la mayor parte del norte de Asia al sur de la tundra, y \"de Kamchatkan\", que se da en el Lejano Oriente ruso.",
+  "taxonomy": {},
+  "wikipedia_summary": "La urraca común, también conocida como picaza, picaraza, marica, pega, o hurraca, es una especie de ave paseriforme de la familia Corvidae que habita en Eurasia. Es una de las aves más comunes en Europa, habita hasta una altitud no superior a los 1500 m s. n. m.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Pica_pica",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 5229490,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=5229490&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/103727048"
+}
