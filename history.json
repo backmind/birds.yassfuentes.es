@@ -2788,6 +2788,17 @@
       "imageHeight": 1367,
       "photographer": "Li Jianong",
       "attribution": "Li Jianong / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "redwin",
+      "comName": "Zorzal alirrojo",
+      "sciName": "Turdus iliacus",
+      "date": "2026-12-22",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28746692/large.jpg",
+      "imageWidth": 1345,
+      "imageHeight": 978,
+      "photographer": "Aleksey Levashkin",
+      "attribution": "Aleksey Levashkin / iNaturalist (CC BY-NC)"
     }
   ]
 }

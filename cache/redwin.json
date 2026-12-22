@@ -1,0 +1,16 @@
+{
+  "description": "El zorzal alirrojo es una especie de ave paseriforme de la familia Turdidae.",
+  "description_source": "wikipedia",
+  "bow_intro": "El Redwing es una especie relativamente pequeña del género Turdus que está ampliamente distribuida por la región paleártica septentrional. Es un migrante de larga distancia que pasa el invierno principalmente en el oeste y el sur de Europa. En estas zonas, el sonido nocturno de los característicos reclamos de la especie cuando migra en masa por encima de sus cabezas es uno de los signos más claros del avance del otoño boreal y un presagio del próximo invierno para los observadores de aves. La especie se reproduce en mosaicos de bosque abierto y vegetación de tundra. Su dieta varía estacionalmente, predominando los insectos y las larvas durante la temporada reproductiva, mientras que los frutos y las semillas adquieren importancia a partir de entonces. Los sexos son muy similares en cuanto a la coloración del plumaje, pero el Redwing puede distinguirse de especies similares por sus flancos y coberteras inferiores del ala rojos y su prominente superciliar blanco-amarillento. A pesar de su amplia distribución, el Redwing parece estar disminuyendo en toda su área de distribución, y actualmente está clasificado como Casi Amenazada según los criterios de la Lista Roja de la UICN.",
+  "taxonomy": {},
+  "wikipedia_summary": "El zorzal alirrojo es una especie de ave paseriforme de la familia Turdidae.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Turdus_iliacus",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 2490781,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=2490781&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22708819"
+}

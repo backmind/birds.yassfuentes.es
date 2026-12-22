@@ -5,10 +5,29 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Mon, 21 Dec 2026 09:04:15 +0000</pubDate>
+    <pubDate>Tue, 22 Dec 2026 09:04:53 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed-full.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Zorzal alirrojo (Turdus iliacus)</title>
+      <link>https://birds.yassfuentes.es/birds/redwin.html</link>
+      <guid isPermaLink="false">bird-of-the-day-redwin-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 09:04:53 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/28746692/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Aleksey Levashkin / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/28746692/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 256 · 2026 · 12 · 22</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/redwin.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/28746692/large.jpg" alt="Zorzal alirrojo" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Aleksey Levashkin / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Zorzal alirrojo — <em>Turdus iliacus</em></h2>
+<p><small><em>Turdidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22708819">LC</a> · Preocupación Menor</small></p>
+<p>El <a href="https://birds.yassfuentes.es/birds/redwin.html">zorzal alirrojo</a> es una especie de ave paseriforme de la familia Turdidae.</p>
+<p>El Redwing es una especie relativamente pequeña del género Turdus que está ampliamente distribuida por la región paleártica septentrional. Es un migrante de larga distancia que pasa el invierno principalmente en el oeste y el sur de Europa. En estas zonas, el sonido nocturno de los característicos reclamos de la especie cuando migra en masa por encima de sus cabezas es uno de los signos más claros del avance del otoño boreal y un presagio del próximo invierno para los observadores de aves. La especie se reproduce en mosaicos de bosque abierto y vegetación de tundra. Su dieta varía estacionalmente, predominando los insectos y las larvas durante la temporada reproductiva, mientras que los frutos y las semillas adquieren importancia a partir de entonces. Los sexos son muy similares en cuanto a la coloración del plumaje, pero el Redwing puede distinguirse de especies similares por sus flancos y coberteras inferiores del ala rojos y su prominente superciliar blanco-amarillento. A pesar de su amplia distribución, el Redwing parece estar disminuyendo en toda su área de distribución, y actualmente está clasificado como Casi Amenazada según los criterios de la Lista Roja de la UICN.</p>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2490781"><img src="https://birds.yassfuentes.es/maps/redwin.png" alt="Distribución mundial de Turdus iliacus según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/redwin?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Turdus_iliacus">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/redwin/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=redwin&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Urraca común (Pica pica)</title>
       <link>https://birds.yassfuentes.es/birds/eurmag1.html</link>
