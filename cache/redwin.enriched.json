@@ -1,0 +1,12 @@
+{
+  "prose": "En los fríos matorrales y bosques abiertos del norte euroasiático, el Zorzal alirrojo (Turdus iliacus) comienza su ciclo vital aprovechando el breve pero intenso verano boreal. Este pequeño pájaro de la familia Turdidae, de temperamento activo, se reproduce en los mosaicos de vegetación de tundra y claros forestales. Con el inicio de la temporada reproductiva, su dieta se basa principalmente en insectos y larvas, esenciales para alimentar a su nidada. Sin embargo, al enfriarse el ambiente, emprende una formidable migración de larga distancia hacia las regiones más templadas del oeste y sur de Europa, convirtiéndose en un verdadero viajero del continente.\n\nDurante estas travesías nocturnas en masa, el fino reclamo del Zorzal alirrojo cruzando el cielo en la penumbra se convierte en uno de los presagios más evocadores del avance del otoño y la llegada del invierno. En sus áreas de invernada, transforma su dieta alimentándose de frutos silvestres y semillas, desempeñando un papel clave en los ecosistemas a través de la dispersión de plantas. Pese a su amplia distribución, la especie sufre un declive constante en sus poblaciones, por lo que actualmente está catalogada como Casi Amenazada en la Lista Roja de la UICN.",
+  "identification": [
+    "Flancos y coberteras inferiores de las alas de un característico color rojo herrumbroso",
+    "Prominente lista superciliar blanco-amarillenta bien definida sobre el ojo",
+    "Tamaño relativamente pequeño en comparación con otros zorzales del género Turdus",
+    "Plumaje muy similar entre machos y hembras",
+    "Reclamo nocturno agudo y característico durante los vuelos migratorios de otoño"
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-22T14:22:29Z"
+}
