@@ -1,0 +1,11 @@
+{
+  "prose": "La Urraca común (Pica pica) es una de las aves más familiares y extendidas de Eurasia. Su distribución se despliega desde el oeste de Europa hasta las costas lejanas del mar de Ojotsk, en el extremo oriental de Rusia. Este córvido habita en una gran variedad de paisajes abiertos con presencia de arbolado, como campos de cultivo, jardines y parques urbanos, generalmente por debajo de los 1500 metros de altitud. En entornos desprovistos de vegetación alta, como las estepas, revela su prodigiosa adaptabilidad al erigir sus voluminosos nidos en torres de alta tensión y otras infraestructuras humanas. Con su larga y ancha cola, sus alas cortas y su plumaje contrastado entre el negro brillante y el blanco inmaculado, es una presencia inconfundible en la naturaleza.\n\nRuidosa, audaz y profundamente inteligente, la Urraca común destaca por un comportamiento inquisitivo y una compleja vida social. Su historia taxonómica refleja la riqueza del género: está estrechamente emparentada con la Urraca oriental (Pica serica), la Urraca de Hudson (Pica hudsonia), la Urraca de Nuttall (Pica nuttalli) y la Urraca árabe (Pica asirensis), taxones que durante largo tiempo fueron clasificados dentro de una misma especie. Como ave omnívora y versátil, cumple una valiosa función ecológica en la dispersión de semillas y el control natural de invertebrados, demostrando una notable plasticidad cognitiva que le permite prosperar en hábitats en permanente transformación.",
+  "identification": [
+    "Plumaje de marcado contraste entre el negro azabache de tonos iridiscentes y el blanco inmaculado de vientre y flancos.",
+    "Cola extraordinariamente larga y ancha, fácilmente distinguible tanto en posado como durante el vuelo.",
+    "Alas cortas con llamativas manchas blancas en las plumas primarias, muy visibles al desplegarse.",
+    "Vocalizaciones metálicas, ásperas y ruidosas emitidas con frecuencia a modo de alarma o contacto social."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-23T14:05:38Z"
+}

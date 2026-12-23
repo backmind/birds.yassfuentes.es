@@ -1,0 +1,12 @@
+{
+  "prose": "En las lindes de los pinares, brezales y pastizales salpicados de arbolado, habita la alondra totovía (Lullula arborea). A diferencia de la mayoría de los miembros de la familia Alaudidae, que prefieren llanuras abiertas y desprovistas de vegetación alta, esta pequeña ave busca la presencia de árboles desde los cuales vigilar su territorio y cantar. Durante la época de celo, el macho se eleva en un vuelo de exhibición amplio y espiralado, sosteniéndose en el aire para interpretar una de las melodías más líquidas, aflautadas y melancólicas del entorno natural. Su estrofa, compuesta por notas descendentes y rítmicas, resuena a gran distancia y constituye un hito sonoro inolvidable en los linderos boscosos.\n\nEl nombre «totovía» es una evocación onomatopéyica directa de la cadencia de su propio canto. Una de sus costumbres más fascinantes es la de cantar durante las noches templadas de luna llena, llenando la penumbra con trinos que compiten en belleza con los del propio ruiseñor. En el ecosistema, cumple una importante función reguladora al consumir grandes cantidades de invertebrados —como escarabajos, arañas u orugas— durante la primavera y el verano, adaptando su dieta en otoño e invierno hacia la búsqueda de semillas en el suelo. Nidifica en una somera depresión del terreno, oculta con maestría entre la hierba y el musgo.",
+  "identification": [
+    "Franja superciliar (ceja) pálida muy marcada que se une en la parte posterior de la nuca.",
+    "Mancha característica en blanco y negro en el borde anterior del ala (alula).",
+    "Canto aflautado y cadencioso, emitido a menudo en vuelo en espiral o desde ramas altas.",
+    "Cola notablemente corta con puntas blancas en las plumas exteriores.",
+    "Cresta corta y discreta en la cabeza, visible cuando el ave se mantiene alerta."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-23T14:04:03Z"
+}
