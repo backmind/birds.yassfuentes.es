@@ -2799,6 +2799,17 @@
       "imageHeight": 978,
       "photographer": "Aleksey Levashkin",
       "attribution": "Aleksey Levashkin / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "woolar1",
+      "comName": "Alondra totovía",
+      "sciName": "Lullula arborea",
+      "date": "2026-12-23",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2421482/large.jpg",
+      "imageWidth": 900,
+      "imageHeight": 580,
+      "photographer": "Paul Cools",
+      "attribution": "Paul Cools / iNaturalist (CC BY-NC)"
     }
   ]
 }

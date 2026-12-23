@@ -1,0 +1,16 @@
+{
+  "description": "La alondra totovía o totovía es un ave paseriforme de la familia Alaudidae.",
+  "description_source": "wikipedia",
+  "bow_intro": "",
+  "taxonomy": {},
+  "wikipedia_summary": "La alondra totovía o totovía es un ave paseriforme de la familia Alaudidae.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Lullula_arborea",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 2490604,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=2490604&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22717411"
+}
