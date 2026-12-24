@@ -1,0 +1,11 @@
+{
+  "prose": "En los azotados litorales del Atlántico norte, donde el oleaje embate con fuerza contra las rocas desnudas, habita un ave de notable resistencia. El Correlimos oscuro (Calidris maritima) es una limícola de cuerpo compacto y robusto que ostenta la distribución invernal más septentrional de todas las aves costeras. Lejos de amedrentarse ante el clima inclemente de las costas rocosas de Islandia, Groenlandia o el este de Canadá, esta especie se desenvuelve con una agilidad pasmosa entre la espuma marina. En pequeños grupos, los individuos buscan alimento con notable confianza a muy poca distancia de las olas embravecidas. Fuera de sus áreas de reproducción suelen permanecer en silencio y, al ser perturbados, realizan vuelos cortos y rasantes sobre la superficie del agua.\n\nLa adaptabilidad del correlimos oscuro se refleja en su dieta cambiante: durante el invierno se alimenta de moluscos marinos y otros invertebrados adheridos a las rocas, mientras que en el verano boreal consume insectos terrestres y marinos, además de semillas. Su plumaje invernal, sobrio y de tonos pizarra a carbón, puede mostrar un sutil brillo púrpura bajo la luz adecuada, transformándose en época estival con llamativos matices castaños y beige. Conocido históricamente por los cazadores en Norteamérica como \"agachadiza invernal\", fue perseguido a principios del siglo XX junto a otras limícolas. Hoy en día, esta especie sigue siendo un testigo vivo de la capacidad de la avifauna para prosperar en los ambientes costeros más extremos.",
+  "identification": [
+    "Plumaje invernal de color pizarra a carbón que puede exhibir un tenue brillo púrpura según la iluminación.",
+    "Cuerpo compacto y corpulento, adaptado para desplazarse sobre rocas expuestas al oleaje.",
+    "Plumaje nupcial de verano con reflejos castaños, beige y marrón claro en las plumas dorsales.",
+    "Comportamiento ágil y confiado cerca del agua, realizando vuelos bajos de corta distancia al ser perturbado."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-24T09:01:36Z"
+}
