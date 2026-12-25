@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Thu, 24 Dec 2026 08:57:26 +0000</pubDate>
+    <pubDate>Fri, 25 Dec 2026 09:08:02 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed-full.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Agachadiza chica (Lymnocryptes minimus)</title>
+      <link>https://birds.yassfuentes.es/birds/jacsni.html</link>
+      <guid isPermaLink="false">bird-of-the-day-jacsni-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 09:08:02 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/168123244/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Aurelie Laurent / iNaturalist (CC BY-NC-SA)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/168123244/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 259 · 2026 · 12 · 25</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/jacsni.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/168123244/large.jpg" alt="Agachadiza chica" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Aurelie Laurent / iNaturalist (CC BY-NC-SA)</em></small></p>
+<h2>Agachadiza chica — <em>Lymnocryptes minimus</em></h2>
+<p><small><em>Scolopacidae</em> · <em>Charadriiformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22693133">LC</a> · Preocupación Menor</small></p>
+<p>Oculta entre la densa vegetación palustre de turberas, marismas y orillas cenagosas, la <a href="https://birds.yassfuentes.es/birds/jacsni.html">agachadiza chica</a> (<em>Lymnocryptes minimus</em>) lleva el arte del camuflaje a su máxima expresión. Siendo la más pequeña de todas las agachadizas y la única especie clasificada dentro del género Lymnocryptes, esta discreta limícola confía plenamente en los tonos pardos y dorados de su plumaje para disolverse en el entorno. A diferencia de otros miembros de su familia que levantan el vuelo a gran distancia ante cualquier señal de peligro, la <a href="https://birds.yassfuentes.es/birds/jacsni.html">agachadiza chica</a> permanece inmóvil y agazapada, despegando únicamente en el último segundo, cuando el intruso está prácticamente encima de ella.</p>
+<p>Durante su forrajeo en humedales templados y septentrionales, exhibe una singularidad biomecánica fascinante: un balanceo vertical rítmico y constante, como si caminara sobre un resorte invisible mientras sondea el lodo blando. Con su pico recto y relativamente corto, extrae invertebrados acuáticos, anélidos y semillas, cumpliendo un papel clave en la dinámica trófica de los suelos empapados. Tras una huida corta y silenciosa, desprovista de las bruscas trayectorias en zigzag de otras limícolas afines, se deja caer de nuevo entre los juncos, reintegrándose al silencio del lodazal.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Tamaño menudo y silueta compacta, con un pico recto visiblemente más corto que el de otras agachadizas.</li><li>Llamativas franjas longitudinales de color amarillo crema o dorado a lo largo del dorso oscuro.</li><li>Curioso movimiento rítmico de balanceo vertical del cuerpo arriba y abajo mientras camina o se alimenta.</li><li>Despegue reacio, silencioso y a quemarropa, buscando cobertura vegetal de inmediato a escasos metros.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2481835"><img src="https://birds.yassfuentes.es/maps/jacsni.png" alt="Distribución mundial de Lymnocryptes minimus según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/jacsni?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Lymnocryptes_minimus">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/jacsni/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=jacsni&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Correlimos oscuro (Calidris maritima)</title>
       <link>https://birds.yassfuentes.es/birds/pursan.html</link>

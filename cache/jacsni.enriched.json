@@ -1,0 +1,11 @@
+{
+  "prose": "Oculta entre la densa vegetación palustre de turberas, marismas y orillas cenagosas, la agachadiza chica (Lymnocryptes minimus) lleva el arte del camuflaje a su máxima expresión. Siendo la más pequeña de todas las agachadizas y la única especie clasificada dentro del género Lymnocryptes, esta discreta limícola confía plenamente en los tonos pardos y dorados de su plumaje para disolverse en el entorno. A diferencia de otros miembros de su familia que levantan el vuelo a gran distancia ante cualquier señal de peligro, la agachadiza chica permanece inmóvil y agazapada, despegando únicamente en el último segundo, cuando el intruso está prácticamente encima de ella.\n\nDurante su forrajeo en humedales templados y septentrionales, exhibe una singularidad biomecánica fascinante: un balanceo vertical rítmico y constante, como si caminara sobre un resorte invisible mientras sondea el lodo blando. Con su pico recto y relativamente corto, extrae invertebrados acuáticos, anélidos y semillas, cumpliendo un papel clave en la dinámica trófica de los suelos empapados. Tras una huida corta y silenciosa, desprovista de las bruscas trayectorias en zigzag de otras limícolas afines, se deja caer de nuevo entre los juncos, reintegrándose al silencio del lodazal.",
+  "identification": [
+    "Tamaño menudo y silueta compacta, con un pico recto visiblemente más corto que el de otras agachadizas.",
+    "Llamativas franjas longitudinales de color amarillo crema o dorado a lo largo del dorso oscuro.",
+    "Curioso movimiento rítmico de balanceo vertical del cuerpo arriba y abajo mientras camina o se alimenta.",
+    "Despegue reacio, silencioso y a quemarropa, buscando cobertura vegetal de inmediato a escasos metros."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-25T09:08:48Z"
+}
