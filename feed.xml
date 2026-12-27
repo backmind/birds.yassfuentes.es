@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Sat, 26 Dec 2026 08:45:23 +0000</pubDate>
+    <pubDate>Sun, 27 Dec 2026 08:57:20 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Cogujada montesina (Galerida theklae)</title>
+      <link>https://birds.yassfuentes.es/birds/thelar1.html</link>
+      <guid isPermaLink="false">bird-of-the-day-thelar1-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 08:57:20 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/241289298/large.jpg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Javisa Hun / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/241289298/large.jpg" />
+      <content:encoded><![CDATA[<p><small>№ 261 · 2026 · 12 · 27 · <a href="https://birds.yassfuentes.es/birds/thelar1.html">Ya publicada: 2026 · 06 · 03</a></small></p>
+<p><a href="https://birds.yassfuentes.es/birds/thelar1.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/241289298/large.jpg" alt="Cogujada montesina" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Javisa Hun / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Cogujada montesina — <em>Galerida theklae</em></h2>
+<p><small><em>Alaudidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22717387">LC</a> · Preocupación Menor</small></p>
+<p>En los paisajes más áridos y expuestos de la península ibérica, el norte de África y el África oriental, una pequeña y discreta silueta desafía la dureza del entorno. Se trata de la <a href="https://birds.yassfuentes.es/birds/thelar1.html">Cogujada Montesina</a> (<em>Galerida theklae</em>), un miembro de la familia de los alaudídos que ha hecho de los terrenos pedregosos, arenosos y de los matorrales dispersos su hogar definitivo. A diferencia de otros congéneres que prefieren el suelo raso, esta especie muestra una notable inclinación por posarse en lo alto de los arbustos, desde donde vigila su territorio con una mezcla de prudencia y altivez. Su capacidad para prosperar en condiciones de extrema aridez, donde la vegetación escasea y el sol castiga con fuerza, la convierte en un verdadero testimonio de adaptación y resistencia en los ecosistemas más severos.</p>
+<p>El gran desafío para los observadores de la naturaleza radica en distinguirla de su pariente más cercana, la <a href="https://birds.yassfuentes.es/birds/crelar1.html">cogujada común</a>. Aunque a simple vista parecen idénticas, la <a href="https://birds.yassfuentes.es/birds/thelar1.html">cogujada montesina</a> revela su identidad a través de sutiles pero firmes detalles anatómicos, como un pico más corto y robusto con la mandíbula inferior curvada, y un obispillo de un vivo tono rojizo que contrasta vivamente al emprender el vuelo. Con una población global saludable que se estima entre los 2.900.000 y los 4.000.000 de ejemplares, esta ave no se encuentra amenazada. Su presencia es fundamental en la cadena trófica de las zonas áridas, actuando como consumidora de semillas e invertebrados, y manteniendo el equilibrio ecológico de unos parajes donde la vida, aunque parezca invisible, late con una fuerza asombrosa.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Pico corto y grueso, con la mandíbula inferior de forma convexa.</li><li>Cresta cefálica corta y con una característica forma de abanico.</li><li>Obispillo de color rojizo que presenta un marcado contraste.</li><li>Pecho con rayas oscuras, gruesas y muy contrastadas.</li><li>Tendencia frecuente a posarse sobre arbustos en lugar de permanecer solo en el suelo.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/9330514"><img src="https://birds.yassfuentes.es/maps/thelar1.png" alt="Distribución mundial de Galerida theklae según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/thelar1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Galerida_theklae">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/thelar1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=thelar1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Bisbita pratense (Anthus pratensis)</title>
       <link>https://birds.yassfuentes.es/birds/meapip1.html</link>
@@ -617,27 +638,6 @@
 <ul><li>Plumaje contrastado, con cabeza, cuello y dorso de color pardo oscuro o negro, y vientre blanco puro.</li><li>Pico fino, recto y puntiagudo de color negro.</li><li>Alas cortas que exigen batidos veloces y continuos durante el vuelo directo.</li><li>Postura erguida y compacta sobre las repisas rocosas de las colonias de nidificación.</li></ul>
 <figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2481342"><img src="https://birds.yassfuentes.es/maps/commur.png" alt="Distribución mundial de Uria aalge según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
 <p><small><a href="https://ebird.org/species/commur?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Uria_aalge">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/commur/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=commur&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Lechuza común occidental (Tyto alba)</title>
-      <link>https://birds.yassfuentes.es/birds/webowl1.html</link>
-      <guid isPermaLink="false">bird-of-the-day-webowl1-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 10:58:11 +0000</pubDate>
-      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/165796940/large.jpg" medium="image" type="image/jpeg">
-        <media:credit role="photographer">john.purvis / iNaturalist (CC BY)</media:credit>
-      </media:content>
-      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/165796940/large.jpg" />
-      <content:encoded><![CDATA[<p><small>№ 231 · 2026 · 11 · 27 · <a href="https://birds.yassfuentes.es/birds/webowl1.html">Ya publicada: 2026 · 05 · 31</a></small></p>
-<p><a href="https://birds.yassfuentes.es/birds/webowl1.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/165796940/large.jpg" alt="Lechuza común occidental" style="max-width:100%;height:auto" /></a></p>
-<p><small><em>© john.purvis / iNaturalist (CC BY)</em></small></p>
-<h2>Lechuza común occidental — <em>Tyto alba</em></h2>
-<p><small><em>Tytonidae</em> · <em>Strigiformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22688504">LC</a> · Preocupación Menor</small></p>
-<p>La <a href="https://birds.yassfuentes.es/birds/webowl1.html">Lechuza Común Occidental</a> (<em>Tyto alba</em>) es una de las rapaces nocturnas más extraordinarias y ampliamente distribuidas del planeta, habitando en casi todos los continentes con excepción de la Antártida y las zonas desérticas o polares. Al caer la noche, esta criatura de vuelo silencioso emerge de sus refugios diurnos —a menudo campanarios, graneros o grietas en viejos edificios— para patrullar campos abiertos y praderas. Lo que hace verdaderamente notable a la lechuza común es su asombrosa adaptación para la caza en la penumbra. Su disco facial, con una silueta perfecta en forma de corazón, actúa como una antena parabólica natural, canalizando el más mínimo sonido de un roedor directamente hacia sus oídos asimétricos, lo que le permite localizar a sus presas en la más absoluta oscuridad sin necesidad de verlas.</p>
-<p>Más allá de su mística apariencia, que bajo la luz de los faros nocturnos se revela de un blanco fantasmal, esta rapaz desempeña un papel ecológico crucial como controladora natural de plagas, consumiendo miles de roedores al año. A diferencia de otros búhos, su repertorio vocal no consiste en un ulular melodioso, sino en un chillido áspero y penetrante que resuena en la noche como un eco del folclore más antiguo. Sus plumas, de una suavidad aterciopelada y bordes desflecados, amortiguan el viento de tal manera que su aproximación es completamente inaudible para sus presas. Es un testimonio viviente de la evolución, una aliada silenciosa de los campos agrícolas que sigue vigilando la penumbra con una precisión inigualable.</p>
-<h3>Identificación en campo</h3>
-<ul><li>Disco facial blanco y muy marcado con una característica forma de corazón.</li><li>Plumaje pálido, de color blanco puro en las partes inferiores y un tono anaranjado con manchas grises en el dorso.</li><li>Vuelo extremadamente silencioso y de aspecto fantasmal, viéndose muy blanca cuando es iluminada por faros en la noche.</li><li>Vocalización consistente en un chillido áspero, agudo y penetrante, muy diferente al ulular de otros búhos.</li></ul>
-<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2497921"><img src="https://birds.yassfuentes.es/maps/webowl1.png" alt="Distribución mundial de Tyto alba según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
-<p><small><a href="https://ebird.org/species/webowl1?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Tyto_alba">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/webowl1/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=webowl1&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
