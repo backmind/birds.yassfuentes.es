@@ -1,0 +1,11 @@
+{
+  "prose": "En la penumbra que envuelve el suelo de los densos bosques siempreverdes de la cuenca amazónica habita una criatura singular: el Hormiguero bandeado (Dichrozona cincta). A ras de tierra, entre la hojarasca húmeda y las raíces sombrías, este discreto habitante se desplaza con un andar oscilante y rítmico, un balanceo constante que recuerda más el porte de una lavandera que el de otros parientes de su familia. Prácticamente confinado al estrato basal de la selva, recorre el sotobosque con detenimiento sobre sus patas pálidas, exhibiendo una silueta compacta marcada por un pico relativamente largo y una cola sumamente corta que apenas sobresale.\n\nEl Hormiguero bandeado es el único representante de su género, un linaje zoológico cuyas relaciones de parentesco exactas aún albergan incógnitas para la ciencia. Aunque se encuentra extendido por amplias zonas del oeste y sur de la Amazonia, sus densidades son bajas y rara vez resulta abundante, convirtiendo cada avistamiento en un hallazgo memorable. Lograr distinguirlo entre la maraña vegetal suele ser una tarea esquiva; sin embargo, se hace notar a través de su potente canto: una sucesión prolongada de silbidos nítidos y de matiz lastimero que aumentan gradualmente en intensidad, quebrando la calma del bosque tropical.",
+  "identification": [
+    "Silueta achaparrada inconfundible, caracterizada por un pico largo, una cola muy corta y patas notablemente pálidas.",
+    "Dorso mayormente pardo con marcadas bandas alares blancas y beige, contrastado por una franja pálida en la rabadilla y partes inferiores claras con motas negras.",
+    "Comportamiento terrestre típico con un andar tambaleante y oscilante sobre el suelo del bosque.",
+    "Canto característico compuesto por una larga secuencia de silbidos sostenidos y lastimeros que ganan volumen progresivamente."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-29T09:45:00Z"
+}

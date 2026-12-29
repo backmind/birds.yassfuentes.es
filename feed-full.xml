@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Mon, 28 Dec 2026 09:54:52 +0000</pubDate>
+    <pubDate>Tue, 29 Dec 2026 09:42:38 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed-full.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2026 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Hormiguero bandeado (Dichrozona cincta)</title>
+      <link>https://birds.yassfuentes.es/birds/banant2.html</link>
+      <guid isPermaLink="false">bird-of-the-day-banant2-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 09:42:38 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/297430763/large.png" medium="image" type="image/png">
+        <media:credit role="photographer">Milan Pestalozzi / iNaturalist (CC BY-NC)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/297430763/large.png" />
+      <content:encoded><![CDATA[<p><small>№ 263 · 2026 · 12 · 29</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/banant2.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/297430763/large.png" alt="Hormiguero bandeado" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Milan Pestalozzi / iNaturalist (CC BY-NC)</em></small></p>
+<h2>Hormiguero bandeado — <em>Dichrozona cincta</em></h2>
+<p><small><em>Thamnophilidae</em> · <em>Passeriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22701543">LC</a> · Preocupación Menor</small></p>
+<p>En la penumbra que envuelve el suelo de los densos bosques siempreverdes de la cuenca amazónica habita una criatura singular: el <a href="https://birds.yassfuentes.es/birds/banant2.html">Hormiguero bandeado</a> (<em>Dichrozona cincta</em>). A ras de tierra, entre la hojarasca húmeda y las raíces sombrías, este discreto habitante se desplaza con un andar oscilante y rítmico, un balanceo constante que recuerda más el porte de una lavandera que el de otros parientes de su familia. Prácticamente confinado al estrato basal de la selva, recorre el sotobosque con detenimiento sobre sus patas pálidas, exhibiendo una silueta compacta marcada por un pico relativamente largo y una cola sumamente corta que apenas sobresale.</p>
+<p>El <a href="https://birds.yassfuentes.es/birds/banant2.html">Hormiguero bandeado</a> es el único representante de su género, un linaje zoológico cuyas relaciones de parentesco exactas aún albergan incógnitas para la ciencia. Aunque se encuentra extendido por amplias zonas del oeste y sur de la Amazonia, sus densidades son bajas y rara vez resulta abundante, convirtiendo cada avistamiento en un hallazgo memorable. Lograr distinguirlo entre la maraña vegetal suele ser una tarea esquiva; sin embargo, se hace notar a través de su potente canto: una sucesión prolongada de silbidos nítidos y de matiz lastimero que aumentan gradualmente en intensidad, quebrando la calma del bosque tropical.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Silueta achaparrada inconfundible, caracterizada por un pico largo, una cola muy corta y patas notablemente pálidas.</li><li>Dorso mayormente pardo con marcadas bandas alares blancas y beige, contrastado por una franja pálida en la rabadilla y partes inferiores claras con motas negras.</li><li>Comportamiento terrestre típico con un andar tambaleante y oscilante sobre el suelo del bosque.</li><li>Canto característico compuesto por una larga secuencia de silbidos sostenidos y lastimeros que ganan volumen progresivamente.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2490236"><img src="https://birds.yassfuentes.es/maps/banant2.png" alt="Distribución mundial de Dichrozona cincta según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/banant2?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Dichrozona_cincta">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/banant2/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=banant2&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Halcón peregrino (Falco peregrinus)</title>
       <link>https://birds.yassfuentes.es/birds/perfal.html</link>

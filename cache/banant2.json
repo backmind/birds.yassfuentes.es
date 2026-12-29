@@ -1,0 +1,16 @@
+{
+  "description": "El hormiguero bandeado u hormiguerito bandeado, es una especie de ave paseriforme de la familia Thamnophilidae, la única especie del género Dichrozona. Es nativa de la cuenca del Amazonas en América del Sur.",
+  "description_source": "wikipedia",
+  "bow_intro": "Único miembro del género Dichrozona , cuyo parentesco aún se considera incierto, la Banded Antbird es un Thamnophilidae maravillosamente distintivo y algo entrañable que está restringido al suelo de los bosques siempreverdes de tierras bajas. Se distingue inmediatamente por el pico relativamente largo, la cola muy corta, las partes superiores en gran parte marrones con barras alares separadas blancas y beige, la banda de la rabadilla pálida, las partes inferiores en gran parte pálidas con marcas negras y sus patas pálidas. Parece casi \"tambalearse\" y \"tambalearse\" por el suelo del bosque, más como un Motacillidae que como un pájaro hormiguero. El Banded Antbird se detecta más fácilmente por su canto ruidoso, que consiste en una larga serie de silbidos prolongados, de sonido ligeramente lastimero, que se hacen gradualmente más intensos. El Banded Antbird está muy extendido pero, en general, es poco común en gran parte del sur y el oeste de la Amazonia.",
+  "taxonomy": {},
+  "wikipedia_summary": "El hormiguero bandeado u hormiguerito bandeado, es una especie de ave paseriforme de la familia Thamnophilidae, la única especie del género Dichrozona. Es nativa de la cuenca del Amazonas en América del Sur.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Dichrozona_cincta",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 2490236,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=2490236&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "LC",
+  "iucn_birdlife_url": "https://datazone.birdlife.org/species/factsheet/22701543"
+}

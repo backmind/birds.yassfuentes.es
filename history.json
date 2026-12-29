@@ -2865,6 +2865,17 @@
       "imageHeight": 1366,
       "photographer": "nautiboy",
       "attribution": "nautiboy / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "banant2",
+      "comName": "Hormiguero bandeado",
+      "sciName": "Dichrozona cincta",
+      "date": "2026-12-29",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297430763/large.png",
+      "imageWidth": 1920,
+      "imageHeight": 1080,
+      "photographer": "Milan Pestalozzi",
+      "attribution": "Milan Pestalozzi / iNaturalist (CC BY-NC)"
     }
   ]
 }
