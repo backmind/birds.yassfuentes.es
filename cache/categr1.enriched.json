@@ -1,0 +1,11 @@
+{
+  "prose": "La garcilla bueyera occidental (Ardea ibis) encarna una de las historias de éxito biológico más asombrosas del reino animal. A diferencia de la inmensa mayoría de sus parientes ardeidos, estrechamente atados a las orillas de humedales y marismas, esta elegante ave blanca ha conquistado los espacios abiertos, praderas y campos agrícolas de medio planeta. Su comportamiento es inconfundible: avanza con un exaggerated y curioso balanceo de cabeza, marchando al compás de grandes animales de pastoreo. Allí donde los herbívoros avanzan removiendo el pasto, la garcilla aprovecha el sobresalto de los insectos que huyen para capturarlos con certera rapidez, transformando las llanuras secas en su coto predilecto.\n\nOriginaria del Viejo Mundo, la garcilla bueyera occidental emprendió a finales del siglo XIX una expansión natural fulgurante que la llevó a cruzar océanos y colonizar América y otros continentes sin intervención humana directa. Su vínculo con la megafauna salvaje y doméstica ha inspirado motes tan singulares como pájaro elefante o el árabe Abu Qerdan, que se traduce como «padre de las garrapatas». Aunque la creencia popular asumía que desparasitaba a los animales, en realidad su sustento principal son los artrópodos terrestres que estos espantan a su paso. Con la llegada de la temporada nupcial, su níveo plumaje se transforma sutilmente, adornándose con delicados mechones dorados y anaranjados en la coronilla, el pecho y el manto.",
+  "identification": [
+    "Plumaje nupcial blanco con penachos dorados o anaranjados en la cabeza, cuello y dorso; completamente blanco fuera de la época de cría.",
+    "Pico relativamente corto y recto de color amarillo, con ojos amarillos y patas predominantemente grisáceas u oscuras.",
+    "Tamaño mediano (46 a 56 cm de longitud) y silueta más compacta y fornida que la de otras garzas blancas.",
+    "Hábito distintivo de alimentarse en pastizales secos junto a ganado u otros grandes herbívoros, exhibiendo un marcado balanceo de cabeza al caminar."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-30T09:33:12Z"
+}
