@@ -1,0 +1,11 @@
+{
+  "prose": "El colirrojo gorjiblanco (Phoenicurus schisticeps) habita en las elevadas y escarpadas cadenas montañosas de Asia, encontrando su hogar entre las laderas del Himalaya y las mesetas del este del continente. En estos entornos de clima riguroso, ocupa bosques subalpinos de coníferas, matorrales de enebro y pendientes rocosas abiertas situadas a gran altitud. Su comportamiento es vivaz e incansable: desciende con frecuencia al suelo para capturar pequeños invertebrados entre las piedras o la hojarasca, ejecutando vuelos breves antes de posarse en ramas bajas, donde suele sacudir rítmicamente su cola rojiza en un movimiento característico de su género que delata su presencia en la penumbra del sotobosque.\n\nAfrontar la dureza de las altas cumbres exige una notable flexibilidad ecológica. A medida que las temperaturas invernales se desploman y la nieve cubre el terreno, el colirrojo gorjiblanco realiza movimientos altitudinales hacia cotas más bajas y protegidas, donde recurre a bayas, pequeños frutos y semillas para compensar la escasez de presas vivas. A través de este consumo estacional de frutos, desempeña un papel ecológico relevante como dispersor de semillas en hábitats alpinos donde la regeneración vegetal es lenta y vulnerable. La belleza de su plumaje nupcial, que combina tonos azul pizarra en la cabeza con un intenso castaño anaranjado y un limpio escudo blanco bajo el pico, convierte cada avistamiento en un hallazgo memorable entre la severidad del paisaje asiático.",
+  "identification": [
+    "Garganta con una mancha blanca pura muy llamativa, bordeada de tonos oscuros que resaltan el contraste.",
+    "Macho con el píleo de color azul pizarra brillante, rostro negro y partes inferiores de un vivo castaño rojizo.",
+    "Parche alar blanco evidente en las alas, visible de forma destacada tanto en reposo como en vuelo.",
+    "Cola rojiza con las plumas centrales más oscuras, la cual agita con sacudidas verticales frecuentes al posarse."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2026-12-31T09:33:45Z"
+}
