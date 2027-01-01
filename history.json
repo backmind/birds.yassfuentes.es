@@ -2898,6 +2898,17 @@
       "imageHeight": 1365,
       "photographer": "Royle Safaris",
       "attribution": "Royle Safaris / iNaturalist (CC BY-NC)"
+    },
+    {
+      "speciesCode": "winwre4",
+      "comName": "Chochín paleártico",
+      "sciName": "Nannus troglodytes",
+      "date": "2027-01-01",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/large.jpg",
+      "imageWidth": 1584,
+      "imageHeight": 1188,
+      "photographer": "William Stephens",
+      "attribution": "William Stephens / iNaturalist (CC BY)"
     }
   ]
 }

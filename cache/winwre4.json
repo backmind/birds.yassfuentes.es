@@ -1,0 +1,16 @@
+{
+  "description": "El chochín común o chochín paleártico es una especie de ave paseriforme de la familia Troglodytidae perteneciente al género Nannus, hasta recientemente (2026) incluido en Troglodytes, es el único de esta familia presente en el Viejo Mundo. Son aves minúsculas de una gran vivacidad. Tiene 28 subespecies reconocidas en su inmensa área de distribución como, por ejemplo, el chochín de Saint Kilda.",
+  "description_source": "wikipedia",
+  "bow_intro": "Este informe resume la historia de vida del Eurasian Wren, incluyendo información relativa a su identificación, sistemática, distribución, hábitat, alimentación, vocalizaciones, ecología reproductiva y estado de conservación. Troglodytes troglodytes islandicus , E. Hartert, 1907, Bulletin of the British Ornithologists’ Club 21:26.—Gilsbakki, Islandia.",
+  "taxonomy": {},
+  "wikipedia_summary": "El chochín común o chochín paleártico es una especie de ave paseriforme de la familia Troglodytidae perteneciente al género Nannus, hasta recientemente (2026) incluido en Troglodytes, es el único de esta familia presente en el Viejo Mundo. Son aves minúsculas de una gran vivacidad. Tiene 28 subespecies reconocidas en su inmensa área de distribución como, por ejemplo, el chochín de Saint Kilda.",
+  "wikipedia_url": "https://es.wikipedia.org/wiki/Nannus_troglodytes",
+  "wikipedia_language": "es",
+  "fallback_text": "",
+  "fallback_language": "",
+  "gbif_taxon_key": 8117862,
+  "distribution_map_url": "https://api.gbif.org/v2/map/occurrence/density/0/0/0@2x.png?taxonKey=8117862&bin=hex&hexPerTile=75&style=classic.poly",
+  "gbif_match": "matched",
+  "iucn_code": "NE",
+  "iucn_birdlife_url": ""
+}

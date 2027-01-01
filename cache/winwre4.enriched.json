@@ -1,0 +1,12 @@
+{
+  "prose": "Entre la hojarasca sombría, los matorrales densos y los troncos caídos de los bosques templados, se mueve una de las criaturas más diminutas y enérgicas del reino animal: el Chochín paleártico (Nannus troglodytes). Con apenas unos diez centímetros de longitud y una silueta redondeada e inconfundible, este paseriforme desafía la penumbra del sotobosque con una vivacidad incansable. Constituye un caso singular en la biogeografía aviar, al ser el único miembro de la familia Troglodytidae presente de forma natural en el Viejo Mundo, un linaje mayoritariamente americano. Pese a su porte casi insignificante, emite una de las voces más prodigiosas y desmedidas de la naturaleza: una cascada cristalina de notas aceleradas y trinos metálicos que proyecta a un volumen asombroso para proclamar su territorio con firmeza inquebrantable.\n\nLa extraordinaria capacidad de adaptación del chochín paleártico le ha permitido extenderse por vastas regiones de Eurasia y el norte de África, diferenciándose en hasta veintiocho subespecies, incluyendo formas adaptadas a la vida insular en lugares remotos como Islandia o el archipiélago escocés de Saint Kilda. Durante la época de cría, el macho hace gala de una actividad febril al construir múltiples nidos abovedados de musgo, ramitas y hojas en grietas de rocas, taludes o huecos de cortezas; luego, la hembra inspecciona las estructuras, elige una y la reviste de plumas para la puesta. Al patrullar meticulosamente cada recoveco en busca de arañas, orugas y pequeños insectos, actúa como un controlador vital de artrópodos en los rincones más inaccesibles del estrato bajo vegetal.",
+  "identification": [
+    "Tamaño minúsculo y silueta compacta con plumaje de tonos pardos rojizos, estriado finamente en las alas y los flancos.",
+    "Cola muy corta y característica, llevada casi siempre erguida en un ángulo conspicuo hacia arriba.",
+    "Ceja pálida e indistinta sobre el ojo y pico fino, ligeramente curvado hacia abajo.",
+    "Canto excepcionalmente potente y nítido para su tamaño, compuesto por trinos veloces y notas agudas concatenadas, junto a reclamos de alarma secos y chasqueantes.",
+    "Desplazamiento ágil y nervioso a ras de suelo o entre la maleza, asemejándose en ocasiones a un ratón que corre bajo la hojarasca."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2027-01-01T09:55:05Z"
+}
