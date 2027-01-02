@@ -1,0 +1,11 @@
+{
+  "prose": "El ganso del Nilo (Alopochen aegyptiaca) se yergue como el único superviviente de su linaje, siendo la única especie viva de su género dentro de la familia de los anátidos. Originario de los cursos de agua, lagos y humedales del África subsahariana y el valle del Nilo, este anseriforme posee una estampa inconfundible y una extraordinaria tenacidad ecológica. Más allá de depender estrictamente de las aguas abiertas, el ganso del Nilo muestra una marcada predilección por pastizales, riberas despejadas y terrenos agrícolas, donde pasta con avidez vegetación tierna, hojas y granos. Se trata de un ave vigilante y de fuerte temperamento territorial, que hace notar su presencia mediante posturas desafiantes y vocalizaciones ásperas a la menor intrusión.\n\nLa trayectoria contemporánea de esta especie está marcada por una asombrosa capacidad de dispersión ligada a escapes de colecciones privadas. Introducido de manera involuntaria en diversos puntos del planeta desde finales del siglo XIX, el ganso del Nilo ha establecido poblaciones reproductoras firmes en Europa y Norteamérica. En el continente europeo está clasificado como una especie exótica invasora de alto riesgo, capaz de competir agresivamente con las aves acuáticas locales y alterar el equilibrio de los ecosistemas donde prolifera. Incluso en sus tierras nativas africanas genera complejos conflictos de convivencia: su apetito por los cereales lo convierte en una molestia frecuente para la agricultura y es un visitante habitual, a veces indeseado, de céspedes artificiales y campos de golf.",
+  "identification": [
+    "Parches circulares de color castaño oscuro alrededor de los ojos que asemejan una máscara sobre la cabeza pálida.",
+    "Mancha parda bien definida en el centro del pecho sobre el plumaje anteado y grisáceo del cuerpo.",
+    "Pico y patas robustas de una tonalidad rosada característica.",
+    "Amplias manchas blancas en las coberteras alares superiores y un espejuelo verde iridiscente, muy contrastantes en vuelo con las plumas de vuelo negras."
+  ],
+  "model": "gemini-3.7-flash",
+  "timestamp": "2027-01-02T09:18:11Z"
+}

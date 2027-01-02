@@ -5,10 +5,31 @@
     <link>https://birds.yassfuentes.es/</link>
     <description>Cada día, una nueva especie de ave.</description>
     <language>es</language>
-    <pubDate>Fri, 01 Jan 2027 09:53:21 +0000</pubDate>
+    <pubDate>Sat, 02 Jan 2027 09:16:48 +0000</pubDate>
     <generator>Bird of the Day (feed format 3)</generator>
     <atom:link href="https://birds.yassfuentes.es/feed-full.xml" rel="self" type="application/rss+xml" />
     <copyright>Datos: eBird/Cornell Lab of Ornithology (ebird.org). Fotos: Macaulay Library, iNaturalist y Wikimedia Commons, © sus respectivos autores. Feed © 2027 Yass Fuentes, proyecto no comercial.</copyright>
+    <item>
+      <title>Ganso del Nilo (Alopochen aegyptiaca)</title>
+      <link>https://birds.yassfuentes.es/birds/egygoo.html</link>
+      <guid isPermaLink="false">bird-of-the-day-egygoo-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 09:16:48 +0000</pubDate>
+      <media:content url="https://inaturalist-open-data.s3.amazonaws.com/photos/130517490/large.jpeg" medium="image" type="image/jpeg">
+        <media:credit role="photographer">Luís Lourenço / iNaturalist (CC BY-NC-ND)</media:credit>
+      </media:content>
+      <media:thumbnail url="https://inaturalist-open-data.s3.amazonaws.com/photos/130517490/large.jpeg" />
+      <content:encoded><![CDATA[<p><small>№ 267 · 2027 · 01 · 02</small></p>
+<p><a href="https://birds.yassfuentes.es/birds/egygoo.html"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/130517490/large.jpeg" alt="Ganso del Nilo" style="max-width:100%;height:auto" /></a></p>
+<p><small><em>© Luís Lourenço / iNaturalist (CC BY-NC-ND)</em></small></p>
+<h2>Ganso del Nilo — <em>Alopochen aegyptiaca</em></h2>
+<p><small><em>Anatidae</em> · <em>Anseriformes</em> // <a href="https://datazone.birdlife.org/species/factsheet/22679993">LC</a> · Preocupación Menor</small></p>
+<p>El <a href="https://birds.yassfuentes.es/birds/egygoo.html">ganso del Nilo</a> (<em>Alopochen aegyptiaca</em>) se yergue como el único superviviente de su linaje, siendo la única especie viva de su género dentro de la familia de los anátidos. Originario de los cursos de agua, lagos y humedales del África subsahariana y el valle del Nilo, este anseriforme posee una estampa inconfundible y una extraordinaria tenacidad ecológica. Más allá de depender estrictamente de las aguas abiertas, el <a href="https://birds.yassfuentes.es/birds/egygoo.html">ganso del Nilo</a> muestra una marcada predilección por pastizales, riberas despejadas y terrenos agrícolas, donde pasta con avidez vegetación tierna, hojas y granos. Se trata de un ave vigilante y de fuerte temperamento territorial, que hace notar su presencia mediante posturas desafiantes y vocalizaciones ásperas a la menor intrusión.</p>
+<p>La trayectoria contemporánea de esta especie está marcada por una asombrosa capacidad de dispersión ligada a escapes de colecciones privadas. Introducido de manera involuntaria en diversos puntos del planeta desde finales del siglo XIX, el <a href="https://birds.yassfuentes.es/birds/egygoo.html">ganso del Nilo</a> ha establecido poblaciones reproductoras firmes en Europa y Norteamérica. En el continente europeo está clasificado como una especie exótica invasora de alto riesgo, capaz de competir agresivamente con las aves acuáticas locales y alterar el equilibrio de los ecosistemas donde prolifera. Incluso en sus tierras nativas africanas genera complejos conflictos de convivencia: su apetito por los cereales lo convierte en una molestia frecuente para la agricultura y es un visitante habitual, a veces indeseado, de céspedes artificiales y campos de golf.</p>
+<h3>Identificación en campo</h3>
+<ul><li>Parches circulares de color castaño oscuro alrededor de los ojos que asemejan una máscara sobre la cabeza pálida.</li><li>Mancha parda bien definida en el centro del pecho sobre el plumaje anteado y grisáceo del cuerpo.</li><li>Pico y patas robustas de una tonalidad rosada característica.</li><li>Amplias manchas blancas en las coberteras alares superiores y un espejuelo verde iridiscente, muy contrastantes en vuelo con las plumas de vuelo negras.</li></ul>
+<figure style="margin:1.5rem 0;text-align:center"><a href="https://www.gbif.org/species/2498252"><img src="https://birds.yassfuentes.es/maps/egygoo.png" alt="Distribución mundial de Alopochen aegyptiaca según GBIF" style="max-width:100%;height:auto" /></a><figcaption><small>Distribución mundial</small></figcaption></figure>
+<p><small><a href="https://ebird.org/species/egygoo?siteLanguage=es">eBird</a> · <a href="https://es.wikipedia.org/wiki/Alopochen_aegyptiaca">Wikipedia</a> · <a href="https://birdsoftheworld.org/bow/species/egygoo/cur/introduction">Birds of the World</a> · <a href="https://search.macaulaylibrary.org/catalog?taxonCode=egygoo&amp;mediaType=photo&amp;sort=rating_rank_desc">Macaulay Library</a></small></p>]]></content:encoded>
+    </item>
     <item>
       <title>Chochín paleártico (Nannus troglodytes)</title>
       <link>https://birds.yassfuentes.es/birds/winwre4.html</link>

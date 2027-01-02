@@ -2909,6 +2909,17 @@
       "imageHeight": 1188,
       "photographer": "William Stephens",
       "attribution": "William Stephens / iNaturalist (CC BY)"
+    },
+    {
+      "speciesCode": "egygoo",
+      "comName": "Ganso del Nilo",
+      "sciName": "Alopochen aegyptiaca",
+      "date": "2027-01-02",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130517490/large.jpeg",
+      "imageWidth": 2048,
+      "imageHeight": 1536,
+      "photographer": "Luís Lourenço",
+      "attribution": "Luís Lourenço / iNaturalist (CC BY-NC-ND)"
     }
   ]
 }
